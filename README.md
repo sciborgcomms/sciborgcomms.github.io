@@ -25,11 +25,13 @@ The SciBorg Communications website (sciborgcommunications.com), served by GitHub
   - Replace those two files to update the logo everywhere. The `-original` files are the uncropped exports.
 
 ## Published Work
-`index.html#work` lists client articles, newest first. To add one, copy an `<article class="card pub">` block:
-- `pub__journal`: the journal name (shown first, in capitals).
-- `pub__roles`: what SciBorg did on the paper (e.g. Statistics, Writing, Submission). Hidden until filled in; search for `PENDING`.
-- `pub__status`: use `pub__status--live` (green) for published papers and `pub__status--soon` for online-first or in-press papers.
-- Also add the paper to the "Published work, for search engines" block in the `<head>` of `index.html`, and update the summary line under the heading.
+`index.html#work` shows each paper as a journal page, newest first. Pages deal in on scroll, get a stamp, tilt towards the mouse on desktop, and open the article when clicked. On phones they become a swipeable row. To add a paper, copy one `<li class="paper">` block:
+- Change `--i` to the paper's position (0, 1, 2…). It sets the order of the deal-in animation.
+- Stamp: `stamp--live` (Published), `stamp--online` (Online first) or `stamp--press` (In press).
+- Papers with a link get the class `paper--linked` and an `<a class="paper__link">` line. Papers without one show "Link soon" and aren't clickable.
+- `paper__role`: what SciBorg did on the paper. Hidden until filled in; search for `PENDING`.
+- Update the two numbers above the pages (`data-count` and the number itself), and the "Published work, for search engines" block in the `<head>`.
+- The interaction code is at the end of `assets/sciborg.js`, and the styles are at the end of `assets/sciborg.css`.
 
 The SAJS paper's DOI isn't active yet, and the South African Orthopaedic Journal paper is in press with no author or link: add these once available.
 
