@@ -7,7 +7,7 @@
    ========================================================================== */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   /* ---- 1. Brand tokens ---- */
   --sb-navy: #132239;          /* hero and dark sections, headings */
@@ -47,7 +47,12 @@
   --band: var(--sb-navy);              /* dark bands (testimonials, contact) */
   --band-card: var(--sb-navy-card);
   --deep: var(--sb-navy-deep);         /* footer, deepest panels */
-  --header: var(--sb-navy);
+  --header: var(--sb-offwhite);
+  --header-industry: var(--sb-white);
+  --built-for: var(--sb-offwhite);
+  --header-line: var(--sb-border);
+  --nav-text: var(--sb-navy);
+  --nav-hover: var(--sb-orange-dark);
   --btn-dark-bg: var(--sb-navy);  --btn-dark-text: var(--sb-white);  --btn-dark-hover: var(--sb-navy-card);
   --link: var(--sb-navy);  --link-hover: var(--sb-orange-dark);
   --shadow: 0 12px 34px rgba(19, 34, 57, .12);
@@ -59,9 +64,11 @@
   --sb-header-h: 82px;
 }
 
-/* ---- 2. Theme tokens: dark ---- */
-@media (prefers-color-scheme: dark) {
-  :root {
+/* ---- 2. Theme tokens: dark ----
+   Used when the visitor picks dark with the toggle (data-theme="dark"), or when
+   their device is set to dark and they haven't picked light. Keep both blocks the same. */
+:root[data-theme="dark"] {
+    color-scheme: dark;
     --bg: #0E1A2C;
     --bg-industry: #0E1A2C;
     --surface: #132239;
@@ -80,11 +87,49 @@
     --band: #182B47;
     --band-card: #22395C;
     --deep: #08111E;
-    --header: var(--sb-navy);
+    --header: #0E1A2C;
+    --header-industry: #0E1A2C;
+    --built-for: #132239;
+    --header-line: #22344F;
+    --nav-text: #FFFFFF;
+    --nav-hover: var(--sb-orange-light);
     --btn-dark-bg: var(--sb-white);  --btn-dark-text: var(--sb-navy);  --btn-dark-hover: var(--sb-peach);
     --link: #E8ECF2;  --link-hover: var(--sb-orange-light);
     --shadow: 0 12px 34px rgba(0, 0, 0, .35);
     --shadow-lift: 0 22px 44px rgba(0, 0, 0, .45);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #0E1A2C;
+      --bg-industry: #0E1A2C;
+      --surface: #132239;
+      --card: #1C2F4C;
+      --text: #CDD5E0;
+      --heading: #FFFFFF;
+      --ink: #E8ECF2;
+      --muted: #9EAABA;
+      --line: #2A3D5C;
+      --hl: var(--sb-orange);
+      --hl-small: var(--sb-orange-light);
+      --soft: #1C2F4C;
+      --soft-line: #2E4466;
+      --tag-a-bg: rgba(255, 158, 61, .16);  --tag-a-text: var(--sb-orange-light);
+      --tag-b-bg: #2A3D5C;                  --tag-b-text: #E8ECF2;
+      --band: #182B47;
+      --band-card: #22395C;
+      --deep: #08111E;
+      --header: #0E1A2C;
+      --header-industry: #0E1A2C;
+      --built-for: #132239;
+    --built-for: #132239;
+      --header-line: #22344F;
+      --nav-text: #FFFFFF;
+      --nav-hover: var(--sb-orange-light);
+      --btn-dark-bg: var(--sb-white);  --btn-dark-text: var(--sb-navy);  --btn-dark-hover: var(--sb-peach);
+      --link: #E8ECF2;  --link-hover: var(--sb-orange-light);
+      --shadow: 0 12px 34px rgba(0, 0, 0, .35);
+      --shadow-lift: 0 22px 44px rgba(0, 0, 0, .45);
   }
 }
 
@@ -147,7 +192,7 @@ h1, h2, h3 { font-weight: 700; }
 .btn-row--center { justify-content: center; }
 .btn-row--tight { gap: 12px; }
 
-/* ---------- Header (always navy, so the logo always sits on dark) ---------- */
+/* ---------- Header ---------- */
 .announce {
   background: var(--sb-orange); color: var(--sb-navy);
   font-size: 14px; text-align: center; padding: 9px 16px;
@@ -157,24 +202,46 @@ h1, h2, h3 { font-weight: 700; }
 .site-header {
   position: sticky; top: 0; z-index: 50;
   background: var(--header);
-  border-bottom: 1px solid var(--sb-line-dark);
+  border-bottom: 1px solid var(--header-line);
 }
+.page-industry .site-header { background: var(--header-industry); }
 .site-header__inner {
   max-width: var(--sb-max); margin: 0 auto; padding: 14px var(--sb-gutter);
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
 }
 .brand { display: flex; align-items: center; flex-shrink: 0; }
-.brand img { display: block; height: 52px; width: auto; }
+.brand img { display: block; height: 48px; width: auto; }
+/* Logo swap: navy artwork on light, white artwork on dark (works with the toggle too) */
+.logo-dark { display: none !important; }
+:root[data-theme="dark"] .logo-light { display: none !important; }
+:root[data-theme="dark"] .logo-dark { display: block !important; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .logo-light { display: none !important; }
+  :root:not([data-theme="light"]) .logo-dark { display: block !important; }
+}
 
-.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px; }
-.nav a:not(.btn) { color: var(--sb-white); text-decoration: none; padding: 6px 0; }
-.nav a:not(.btn):hover { color: var(--sb-orange-light); }
+.header-actions { display: flex; align-items: center; gap: 10px; }
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: 999px; flex-shrink: 0;
+  border: 1.5px solid var(--header-line); background: transparent; color: var(--nav-text); cursor: pointer;
+}
+.theme-toggle:hover { border-color: var(--nav-text); }
+.theme-toggle svg { width: 20px; height: 20px; }
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle[aria-pressed="true"] .icon-sun { display: block; }
+.theme-toggle[aria-pressed="true"] .icon-moon { display: none; }
+.no-js .theme-toggle { display: none; }
+
+.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px; margin-left: auto; }
+.nav a:not(.btn) { color: var(--nav-text); text-decoration: none; padding: 6px 0; }
+.nav a:not(.btn):hover { color: var(--nav-hover); }
 .nav a[aria-current="page"] { font-weight: 700; border-bottom: 3px solid var(--sb-orange); padding-bottom: 3px; }
 
 .nav-toggle {
   display: none; align-items: center; justify-content: center;
   width: 48px; height: 48px; border-radius: 999px;
-  border: 1.5px solid var(--sb-line-dark); background: transparent; color: var(--sb-white);
+  border: 1.5px solid var(--header-line); background: transparent; color: var(--nav-text);
   cursor: pointer;
 }
 .nav-toggle svg { width: 22px; height: 22px; }
@@ -183,18 +250,19 @@ h1, h2, h3 { font-weight: 700; }
 .nav-toggle[aria-expanded="true"] .icon-close { display: block; }
 
 @media (max-width: 900px) {
-  .brand img { height: 40px; }
+  .brand img { height: 38px; }
   .js .nav-toggle { display: inline-flex; }
+  .js .page-industry .nav { background: var(--header-industry); }
   .js .nav {
     display: none; position: absolute; left: 0; right: 0; top: 100%;
     flex-direction: column; align-items: stretch; gap: 0;
-    background: var(--header); border-bottom: 1px solid var(--sb-line-dark);
-    box-shadow: 0 18px 30px rgba(0, 0, 0, .25);
+    background: var(--header); border-bottom: 1px solid var(--header-line);
+    box-shadow: var(--shadow);
     padding: 8px var(--sb-gutter) 20px; font-size: 17px;
   }
   .js .nav.is-open { display: flex; }
-  .js .nav a:not(.btn) { padding: 14px 0; border-bottom: 1px solid var(--sb-line-dark); }
-  .js .nav a[aria-current="page"] { color: var(--sb-orange); }
+  .js .nav a:not(.btn) { padding: 14px 0; border-bottom: 1px solid var(--header-line); }
+  .js .nav a[aria-current="page"] { color: var(--hl-small); }
   .js .nav .btn { margin-top: 16px; }
 }
 
@@ -400,7 +468,7 @@ a.card:hover { color: var(--text); }
 .site-footer a:hover { color: var(--sb-orange-light); }
 .site-footer__top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; }
 .site-footer__brand { display: flex; flex-direction: column; gap: 8px; max-width: 320px; }
-.site-footer__logo { display: block; align-self: flex-start; height: 48px; width: auto; margin-bottom: 10px; }
+.site-footer__logo { display: block; align-self: flex-start; height: 44px; width: auto; margin-bottom: 12px; }
 .site-footer__line { font-size: 22px; font-weight: 500; color: var(--sb-white); }
 .site-footer__cols { display: flex; flex-wrap: wrap; gap: 32px 56px; font-size: 15px; }
 .site-footer__col { display: flex; flex-direction: column; gap: 8px; }
@@ -543,8 +611,7 @@ a.card:hover { color: var(--text); }
 .chart-line { stroke-dasharray: 600; animation: sb-chart 2.6s ease-out .4s both; }
 
 .built-for { background: var(--bg); padding: 26px var(--sb-gutter); border-bottom: 1px solid var(--line); }
-.page-industry .built-for { background: var(--sb-offwhite); }
-@media (prefers-color-scheme: dark) { .page-industry .built-for { background: var(--surface); } }
+.page-industry .built-for { background: var(--built-for); }
 .built-for__list {
   max-width: var(--sb-max); margin: 0 auto; padding: 0; list-style: none;
   display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 36px;

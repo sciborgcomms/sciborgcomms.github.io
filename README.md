@@ -9,8 +9,13 @@ The SciBorg Communications website (sciborgcommunications.com), served by GitHub
 - `referral.html`, `review.html`: short links that redirect (Refer & Earn section, Quick-Review form)
 
 ## Styles, logo and dark mode
-- All colours and fonts are CSS variables at the top of `assets/sciborg.css`. Dark mode follows the visitor's device setting; its colours are in the `prefers-color-scheme: dark` block just below.
-- The logo is one file used everywhere: `assets/logo/sciborg-logo-on-dark.svg`. Replace that file to change it on every page. The header and footer are always navy, so use a version made for dark backgrounds.
+- All colours and fonts are CSS variables at the top of `assets/sciborg.css`. The light theme follows the original design plan; the dark theme uses the navy palette.
+- Dark mode follows the visitor's device setting. The moon/sun button in the header lets them override it, and the choice is remembered (`localStorage`, key `sb-theme`). A small script in each page's `<head>` applies the saved choice before the page paints, so there's no flash.
+- The dark colours live in two identical blocks in `assets/sciborg.css` (one for the toggle, one for the device setting). Change both together.
+- Logos (in `assets/logo/`):
+  - `sciborg-logo.svg`: navy artwork, used in the header in light mode.
+  - `sciborg-logo-white.svg`: white artwork, used in the header in dark mode and always in the (navy) footer.
+  - Replace those two files to update the logo everywhere. The `-original` files are the uncropped exports.
 
 ## Content still to add
 These sections are built but switched off with a `hidden` attribute until the content exists. Search the HTML for `PENDING`.
