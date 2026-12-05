@@ -29,11 +29,6 @@
   }
 
 
-    });
-  }
-  systemDark.addEventListener('change', syncTheme);
-  syncTheme();
-
   // Scroll reveal fallback for browsers without scroll-driven animations
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var cssReveal = window.CSS && CSS.supports && CSS.supports('animation-timeline: view()');
