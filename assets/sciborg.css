@@ -679,3 +679,13 @@ a.card:hover { color: var(--text); }
   .lift, .arrow, .btn, .terms summary svg, .included summary svg { transition: none; }
   .lift:hover, .lift:hover .arrow { transform: none; }
 }
+
+/* Long-form text pages (privacy policy, and later Insights articles) */
+.prose { max-width: 760px; margin: 0 auto; font-size: 17px; line-height: 1.7; }
+.prose h1 { margin: 0; }
+.prose h2 { color: var(--heading); font-size: 24px; line-height: 1.25; margin: 44px 0 10px; }
+.prose p, .prose ul { margin: 0 0 14px; }
+.prose ul { padding-left: 22px; }
+.prose li { margin-bottom: 6px; }
+.prose strong { color: var(--heading); }
+.prose__updated { color: var(--muted); font-size: 15px; margin-top: 8px; }
