@@ -7,6 +7,12 @@ The SciBorg Communications website (sciborgcommunications.com), served by GitHub
 - `postgraduate.html`: postgraduate (MMed, MSc, PhD) services, How We Work, Refer & Earn
 - `industry.html`: industry publication support
 - `referral.html`, `review.html`: short links that redirect (Refer & Earn section, Quick-Review form)
+- `404.html`: shown for any address that doesn't exist. Its links and file paths start with `/` because it can appear at any depth.
+
+## Search engines
+- `sitemap.xml` lists the pages search engines should show. When you add a page, add a `<url>` block for it, and update `<lastmod>` when a page changes a lot.
+- `robots.txt` lets all search engines and AI assistants read the whole site and points them to the sitemap.
+- Google Search Console is verified for the whole domain with a DNS TXT record (`google-site-verification=…`) in Squarespace. Don't delete that record.
 
 ## Styles, logo and dark mode
 - All colours and fonts are CSS variables at the top of `assets/sciborg.css`. The light theme follows the original design plan; the dark theme uses the navy palette.
