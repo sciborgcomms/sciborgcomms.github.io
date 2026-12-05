@@ -17,9 +17,11 @@ The SciBorg Communications website (sciborgcommunications.com), served by GitHub
   - `sciborg-logo-white.svg`: white artwork, used in the header in dark mode and always in the (navy) footer.
   - Replace those two files to update the logo everywhere. The `-original` files are the uncropped exports.
 
+## Published Work
+`index.html#work` lists client articles. To add one, copy an `<article>` card. The South African Orthopaedic Journal paper is shown as in press with no author or link: add both once it is published.
+
 ## Content still to add
 These sections are built but switched off with a `hidden` attribute until the content exists. Search the HTML for `PENDING`.
-- **Published Work** (`index.html#work`): 3 to 6 articles with title, journal, year and DOI.
 - **Co-founder profile** (`index.html#about`, and a line on `industry.html#team`): name, photo (`assets/team/co-founder.jpg`), title, post-nominals, credentials, bio, LinkedIn.
 - **Industry testimonial** (`index.html#testimonials`): quote plus role and company type.
 - **Insights** (`index.html#insights`): links to real articles.

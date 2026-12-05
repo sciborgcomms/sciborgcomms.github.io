@@ -249,7 +249,7 @@ h1, h2, h3 { font-weight: 700; }
 .nav-toggle[aria-expanded="true"] .icon-open { display: none; }
 .nav-toggle[aria-expanded="true"] .icon-close { display: block; }
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .brand img { height: 38px; }
   .js .nav-toggle { display: inline-flex; }
   .js .page-industry .nav { background: var(--header-industry); }
@@ -410,6 +410,7 @@ a.card:hover { color: var(--text); }
 .card__journal { font-size: 15px; font-style: italic; }
 .card__authors { font-size: 14px; color: var(--muted); }
 .card__link { margin-top: auto; font-size: 15px; font-weight: 700; }
+.card__status { margin-top: auto; font-size: 15px; font-weight: 700; color: var(--muted); }
 .card__kicker { font-size: 13px; font-weight: 500; color: var(--hl-small); }
 .card__summary { font-size: 15px; }
 
