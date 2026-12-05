@@ -1,255 +1,292 @@
-<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>    <meta charset="UTF-8">    <meta name="viewport" content="width=device-width, initial-scale=1.0">        <!-- SEO Meta Tags -->    <title>Masters & PhD Thesis and Publication Support in South Africa | SciBorg Communications</title>    <meta name="description" content="SciBorg Communications offers expert academic writing, editing, and publication support for Masters and PhD students in South Africa. We help turn your research into a high-quality thesis, dissertation, or publication.">    <meta name="keywords" content="academic writing, publication support, postgraduate, masters thesis, phd thesis, dissertation help, thesis editing, manuscript preparation, medical writing, scientific editing, South Africa, research publication">    <meta name="author" content="SciBorg Communications">        <!-- Favicon Links - More Robust Version -->    <link rel="icon" href="./sciborg-favicon.png" type="image/png">    <link rel="apple-touch-icon" sizes="180x180" href="./sciborg-favicon.png">    <link rel="icon" type="image/png" sizes="32x32" href="./sciborg-favicon.png">    <link rel="icon" type="image/png" sizes="16x16" href="./sciborg-favicon.png">
-    <!-- Open Graph Meta Tags (for social sharing on Facebook, LinkedIn, etc.) -->    <meta property="og:title" content="Masters & PhD Thesis and Publication Support | SciBorg Communications">    <meta property="og:description" content="Expert academic writing and publication support for Masters and PhD students in South Africa.">    <meta property="og:type" content="website">    <meta property="og:url" content="https://sciborgcommunications.com/">    <meta property="og:image" content="https://sciborgcommunications.com/sciborg-social-preview.png">        <!-- Twitter Card Meta Tags -->    <meta name="twitter:card" content="summary_large_image">    <meta name="twitter:title" content="Masters & PhD Thesis and Publication Support | SciBorg Communications">    <meta name="twitter:description" content="Expert academic writing and publication support for Masters and PhD students in South Africa.">    <meta name="twitter:image" content="https://sciborgcommunications.com/sciborg-social-preview.png">
-    <script src="https://cdn.tailwindcss.com"></script>    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">        <!-- JSON-LD Structured Data for Local Business -->    <script type="application/ld+json">    {      "@context": "https://schema.org",      "@type": "ProfessionalService",      "name": "SciBorg Communications",      "telephone": "+27638423112",      "email": "admin@sciborgcommunications.com",      "description": "Affordable and expert academic writing, editing, and publication support for postgraduate medical and science students in South Africa.",      "address": {        "@type": "PostalAddress",        "addressCountry": "ZA"      },      "url": "https://sciborgcommunications.com/",      "provider": {        "@type": "Person",        "name": "SciBorg Communications"      },      "areaServed": {        "@type": "Country",        "name": "South Africa"      }    }    </script>        <style>        body {            font-family: 'Ubuntu', sans-serif;            background-color: #fbfbf3;            color: #132239;        }        .hero-bg {            background-color: #132239; /* Official dark blue */        }        .accent-color {            color: #ff9e3d; /* Official orange */        }        .accent-bg {            background-color: #ff9e3d; /* Official orange */        }        .accent-bg-hover:hover {            background-color: #e88b2a; /* Darker orange for hover */        }        /* This class is now just a hook for the underline pseudo-element */        .section-title {} 
-        .section-title::after {            content: '';            position: absolute;            bottom: 0;            left: 50%;            transform: translateX(-50%);            width: 80px;            height: 4px;            background-color: #ff9e3d; /* Official orange */            border-radius: 2px;        }
-        
-        /* Style for card titles */
-        .card-title {
-            position: relative;
-            padding-bottom: 8px; /* Give space for the underline */
-            /* margin-bottom: 1rem; -- Already handled by mb-4 class */
-        }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        .card-title::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0; /* Changed from 50% */
-            transform: none; /* Removed translateX(-50%) */
-            width: 50px; /* A bit smaller than the main title */
-            height: 3px; /* A bit thinner */
-            background-color: #ff9e3d; /* Official orange */
-            border-radius: 2px;
-        }
-
-        .highlight-card {
-            border: 2px solid #ff9e3d; /* Official orange */
-            position: relative; /* Added for badge positioning */
-        }
-
-        .best-value-badge {
-            position: absolute;
-            top: 0px; /* Adjust as needed */
-            right: 0px; /* Adjust as needed */
-            background-color: #ff9e3d; /* Accent orange */
-            color: white;
-            padding: 4px 12px;
-            border-top-right-radius: 6px; /* Match card radius */
-            border-bottom-left-radius: 6px;
-            font-weight: bold;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
-        }
-
-        /* Summary styling for T&Cs toggle */
-        details > summary {
-            list-style: none;
-            cursor: pointer;
-        }
-        details > summary::-webkit-details-marker {
-            display: none;
-        }
-
-        section[id] {            scroll-margin-top: 100px; /* Adjust this value to match your header's height */        }    </style></head><body class="text-gray-700">
-
-    <!-- Top Referral Banner -->
-    <div class="bg-[#132239] text-white py-2 text-center text-sm relative z-[60]">
-        <div class="container mx-auto px-6">
-            <span class="font-bold text-[#ff9e3d] mr-2">Refer &amp; Earn!</span> 
-            Give your colleagues expert support and earn 2.5% of their project value as credit. 
-            <a href="#refer-and-earn" class="underline hover:text-[#ff9e3d] transition duration-300 ml-1">See how it works</a>
-        </div>
-    </div>
-
-    <!-- Header & Navigation -->    <header class="shadow-md sticky top-0 z-50" style="background-color: #fbfbf3;">        <nav class="container mx-auto px-6 py-2 flex justify-between items-center" aria-label="Main Navigation">            <a href="#" aria-label="Home">                <!-- Logo placeholder -->                <img src="SciBorg_logo.svg" alt="SciBorg Communications Logo" class="h-24 w-auto">            </a>            <!-- Desktop Menu -->            <div class="hidden md:flex space-x-8 items-center">                <a href="#about" class="text-gray-600 hover:accent-color transition duration-300">About</a>                <a href="#services" class="text-gray-600 hover:accent-color transition duration-300">Services</a>                <a href="#process" class="text-gray-600 hover:accent-color transition duration-300">Our Process</a>                <a href="#refer-and-earn" class="text-gray-600 hover:accent-color transition duration-300">Referrals</a>                <a href="#contact" class="text-gray-600 hover:accent-color transition duration-300">Contact</a>            </div>            <!-- Mobile Menu Button -->            <div class="md:hidden">                <button id="menu-btn" type="button" class="z-40 block text-gray-800 hover:text-gray-600 focus:outline-none">                    <svg id="menu-open-icon" class="h-6 w-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">                        <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>                    </svg>                    <svg id="menu-close-icon" class="h-6 w-6 hidden" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">                        <path d="M6 18L18 6M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>                    </svg>                </button>            </div>        </nav>         <!-- Mobile Menu -->        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full shadow-md" style="background-color: #fbfbf3;">            <a href="#about" class="mobile-menu-link block text-center text-gray-600 hover:bg-gray-200 py-4">About</a>            <a href="#services" class="mobile-menu-link block text-center text-gray-600 hover:bg-gray-200 py-4">Services</a>            <a href="#process" class="mobile-menu-link block text-center text-gray-600 hover:bg-gray-200 py-4">Our Process</a>            <a href="#refer-and-earn" class="mobile-menu-link block text-center text-gray-600 hover:bg-gray-200 py-4">Referrals</a>            <a href="#contact" class="mobile-menu-link block text-center text-gray-600 hover:bg-gray-200 py-4">Contact</a>        </div>    </header>
-    <main>        <!-- Hero Section -->        <section class="hero-bg text-white py-20 md-py-32">            <div class="container mx-auto px-6 text-center">                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4">From Proposal to Publication</h1>                <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-3xl mx-auto">We provide affordable, streamlined, and expert support to guide your research from a winning proposal to a high-impact publication.</p>                <div class="flex justify-center space-x-4">                    <a href="#contact" class="accent-bg text-[#132239] font-bold py-3 px-8 rounded-full accent-bg-hover transition duration-300">Contact for Pricing</a>                    <a href="#services" class="bg-white text-gray-800 font-bold py-3 px-8 rounded-full hover:bg-gray-200 transition duration-300">Our Services</a>                </div>            </div>        </section>
-        <!-- About Us Section -->        <section id="about" class="py-20 bg-white">            <div class="container mx-auto px-6">                <h2 class="section-title text-4xl md:text-5xl font-bold mb-6 text-center relative pb-4">Bridging the Gap from Proposal to Publication</h2>                <p class="text-lg mb-20 text-center max-w-3xl mx-auto text-gray-600">Brilliant research shouldn't stay on a hard drive. We saw that valuable work from South African Masters and PhD students often remains unpublished due to time and resource constraints. Drawing on our experience in global medical communications, SciBorg was founded to provide the expert support you need to get your work seen.</p>                <div class="grid md:grid-cols-3 gap-8 text-center">                    <div class="p-6">                        <div class="accent-bg text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" role="img" aria-labelledby="accelerateIconTitle"><title id="accelerateIconTitle">Icon representing speed</title><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>                        </div>                        <h3 class="text-xl font-bold mb-2">Accelerate Your Timeline</h3>                        <p>We handle the time-consuming writing and admin, letting you focus on your core intellectual and scientific work.</p>                    </div>                    <div class="p-6">                         <div class="accent-bg text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" role="img" aria-labelledby="qualityIconTitle"><title id="qualityIconTitle">Icon representing quality assurance</title><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>                        </div>                        <h3 class="text-xl font-bold mb-2">Ensure Publication Quality</h3>                        <p>Our work strictly adheres to <a href="https://www.ismpp.org/gpp-2022" target="_blank" rel="noopener noreferrer" class="underline hover:accent-color transition duration-300">Good Publication Practice (GPP) guidelines</a>, ensuring ethical, high-quality outputs.</p>                    </div>                    <div class="p-6">                        <div class="accent-bg text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" role="img" aria-labelledby="supportIconTitle"><title id="supportIconTitle">Icon representing expert support</title><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>                        </div>                        <h3 class="text-xl font-bold mb-2">Expert Writing Support</h3>                        <p>From proposal drafting and editing to journal submission, we support you at every stage.</p>                    </div>                </div>            </div>        </section>
-        <!-- Services Section -->        <section id="services" class="py-20">            <div class="container mx-auto px-6">                <h2 class="section-title text-4xl md:text-5xl font-bold mb-6 text-center relative pb-4">Our Academic Publication & Statistical Services</h2>                <p class="text-lg mb-20 text-center max-w-3xl mx-auto text-gray-600">We offer a range of services tailored to your specific needs, from targeted drop-in support to comprehensive start-to-finish packages for your thesis or manuscript.</p>                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">                    <!-- Start-to-Finish -->                    <div class="bg-white rounded-lg shadow-lg p-8 flex flex-col highlight-card">                        <div class="best-value-badge">Best Value</div>                        <h3 class="text-2xl font-bold mb-4 card-title">Start-to-Finish Packages</h3>                        <p class="text-gray-600 mb-6 flex-grow">All-inclusive, dedicated support for your entire research project, from proposal to final thesis or manuscript submission.</p>                         <ul class="text-left space-y-2 mb-6 flex-grow text-sm">                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Full Scientific &amp; Writing Support</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Submission-Ready Proposal &amp; Thesis</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Alignment Calls at Each Stage</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Plain Language Summary (PLS)</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Proposal &amp; Thesis Defence Slide Decks</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Manuscript Draft Development</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Complex Statistical Modelling &amp; Analysis</span></li>                        </ul>                        <p class="text-xs text-gray-500 mt-4 italic text-center">Services are package-dependent. Contact us for a detailed breakdown of our comprehensive packages.</p>                        <a href="#contact" class="mt-4 accent-bg text-[#132239] font-bold py-2 px-4 rounded-full text-center accent-bg-hover transition duration-300">Request a Quote</a>                    </div>                    <!-- Drop-in Support -->                    <div class="bg-white rounded-lg shadow-lg p-8 flex flex-col">                        <h3 class="text-2xl font-bold mb-4 card-title">Drop-In Writing Support</h3>                        <p class="text-gray-600 mb-6 flex-grow">Perfect for targeted assistance on a specific document, whether it's a proposal, thesis chapter, or manuscript.</p>                        <ul class="text-left space-y-2 mb-6 flex-grow text-sm">                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Copy Editing &amp; Structure</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Academic Tone &amp; Style Optimisation</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Table &amp; Figure Captions</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Content &amp; Lit Review Enhancement</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Draft Generation for Sections</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Citation &amp; Reference Formatting</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Reference Accuracy Check</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Argument &amp; Content Analysis</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Strategic Scientific Input</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Table &amp; Figure Design</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Strategic Alignment Call</span></li>                            <li class="flex items-start"><svg class="w-5 h-5 accent-color mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span>Plain Language Summary (PLS)</span></li>                        </ul>                        <p class="text-xs text-gray-500 mt-4 italic text-center">Services are grouped into tiers and are package-dependent. Contact us to find the right fit for your needs.</p>                        <a href="#contact" class="mt-4 accent-bg text-[#132239] font-bold py-2 px-4 rounded-full text-center accent-bg-hover transition duration-300">Request a Quote</a>                    </div>                    <!-- Statistical Analysis -->                    <div class="bg-white rounded-lg shadow-lg p-8 flex flex-col">                        <h3 class="text-2xl font-bold mb-4 card-title">Statistical Analysis</h3>                        <p class="text-gray-600 mb-6 flex-grow">Turn your raw data into a clear, robust, and compelling narrative. We manage everything from basic diagnostic reports to advanced multivariable models.</p>                         <ul class="text-left space-y-2 mb-6 flex-grow">                            <li class="flex items-center"><svg class="w-5 h-5 accent-color mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2S000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Descriptive statistics &amp; testing</li>                            <li class="flex items-center"><svg class="w-5 h-5 accent-color mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Advanced multivariable modelling (linear, logistic, survival/Cox)</li>                             <li class="flex items-center"><svg class="w-5 h-5 accent-color mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Identification of independent predictors</li>                             <li class="flex items-center"><svg class="w-5 h-5 accent-color mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Publication-ready tables, graphs &amp; visuals</li>                             <li class="flex items-center"><svg class="w-5 h-5 accent-color mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Concise reports &amp; interpretation</li>                        </ul>                        <p class="text-xs text-gray-500 mt-4 italic text-center">Services are grouped into tiers and are package-dependent. Contact us to find the right fit for your needs.</p>                        <a href="#contact" class="mt-4 accent-bg text-[#132239] font-bold py-2 px-4 rounded-full text-center accent-bg-hover transition duration-300">Request a Quote</a>                    </div>                    <!-- Graphics Support -->                                        <div class="bg-white rounded-lg shadow-lg p-8 flex flex-col">                        <h3 class="text-2xl font-bold mb-4 card-title">Graphics & Design</h3>                        <p class="text-gray-600 mb-6 flex-grow">Transform your complex findings into clear, powerful visuals that get your research the attention it deserves.</p>                         <ul class="text-left space-y-2 mb-6 flex-grow">                            <li class="flex items-center"><svg class="w-5 h-5 accent-color mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Slide Deck Design</li>                            <li class="flex items-center"><svg class="w-5 h-5 accent-color mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Conference Poster Design</li>                             <li class="flex items-center"><svg class="w-5 h-5 accent-color mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Infographic Design</li>                        </ul>                        <a href="#contact" class="mt-auto accent-bg text-[#132239] font-bold py-2 px-4 rounded-full text-center accent-bg-hover transition duration-300">Request a Quote</a>                    </div>                </div>            </div>        </section>
-        <!-- Process Section -->        <section id="process" class="py-20 bg-white">            <div class="container mx-auto px-6">                <h2 class="section-title text-4xl md:text-5xl font-bold mb-6 text-center relative pb-4">Our Collaborative Process</h2>                <p class="text-lg mb-20 text-center max-w-3xl mx-auto text-gray-600">We follow a simple, transparent process to ensure your project runs smoothly from start to finish.</p>                 <div class="max-w-5xl mx-auto">                    <div class="grid md:grid-cols-5 gap-8 relative">                        <div class="text-center">                            <div class="relative">                                <div class="mx-auto w-20 h-20 rounded-full accent-bg text-[#132239] flex items-center justify-center text-3xl font-bold shadow-lg">1</div>                            </div>                            <h3 class="mt-4 text-lg font-semibold">Consultation</h3>                            <p class="mt-2 text-sm text-gray-600">A free consultation to discuss your project and goals.</p>                        </div>                        <div class="text-center">                            <div class="relative">                                <div class="mx-auto w-20 h-20 rounded-full accent-bg text-[#132239] flex items-center justify-center text-3xl font-bold shadow-lg">2</div>                            </div>                            <h3 class="mt-4 text-lg font-semibold">Agreement</h3>                            <p class="mt-2 text-sm text-gray-600">We provide a detailed quote and agreement for your approval.</p>                        </div>                        <div class="text-center">                            <div class="relative">                                <div class="mx-auto w-20 h-20 rounded-full accent-bg text-[#132239] flex items-center justify-center text-3xl font-bold shadow-lg">3</div>                            </div>                            <h3 class="mt-4 text-lg font-semibold">Commencement</h3>                            <p class="mt-2 text-sm text-gray-600">Your deposit secures the booking and our work begins.</p>                        </div>                        <div class="text-center">                             <div class="relative">                                <div class="mx-auto w-20 h-20 rounded-full accent-bg text-[#132239] flex items-center justify-center text-3xl font-bold shadow-lg">4</div>                            </div>                            <h3 class="mt-4 text-lg font-semibold">Collaboration</h3>                            <p class="mt-2 text-sm text-gray-600">We draft, you review, and we revise to perfection.<br><span class="text-xs text-gray-500">(Feedback drafts are package dependent)</span></p>                        </div>                        <div class="text-center">                            <div class="relative">                                <div class="mx-auto w-20 h-20 rounded-full accent-bg text-[#132239] flex items-center justify-center text-3xl font-bold shadow-lg">5</div>                            </div>                            <h3 class="mt-4 text-lg font-semibold">Finalisation</h3>                            <p class="mt-2 text-sm text-gray-600">Final payment is due upon delivery of the completed project.</p>                        </div>                    </div>                </div>            </div>        </section>
-
-        <!-- Referral Section -->
-        <section id="refer-and-earn" class="py-20" style="background-color: #fbfbf3;">
-            <div class="container mx-auto px-6">
-                <h2 class="section-title text-4xl md:text-5xl font-bold mb-6 text-center relative pb-4">Refer &amp; Earn</h2>
-                <p class="text-lg mb-16 text-center max-w-3xl mx-auto text-gray-600">Know someone who could use our help? Refer them and earn credit towards your own project.</p>
-                
-                <!-- How It Works -->
-                <div class="grid md:grid-cols-3 gap-8 mb-16 max-w-5xl mx-auto">
-                    <div class="bg-white p-8 rounded-lg shadow-md text-center">
-                        <div class="mx-auto w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center mb-4">
-                            <svg class="w-8 h-8 text-[#132239]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2">1. Refer</h3>
-                        <p class="text-gray-600 text-sm">Mention SciBorg to a colleague, peer, or student who needs writing, statistics, or design support.</p>
-                    </div>
-                    <div class="bg-white p-8 rounded-lg shadow-md text-center">
-                        <div class="mx-auto w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center mb-4">
-                            <svg class="w-8 h-8 text-[#132239]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2">2. Connect</h3>
-                        <p class="text-gray-600 text-sm">When they contact us, ask them to mention your name. Or tell us yourself: email us at <a href="mailto:admin@sciborgcommunications.com" class="underline hover:text-[#ff9e3d] transition duration-300">admin@sciborgcommunications.com</a> and we'll watch out for them.</p>
-                    </div>
-                    <div class="bg-white p-8 rounded-lg shadow-md text-center">
-                        <div class="mx-auto w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center mb-4">
-                            <svg class="w-8 h-8 text-[#132239]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2">3. Earn</h3>
-                        <p class="text-gray-600 text-sm">Once they sign up and pay their first invoice, we add a credit to your account.</p>
-                    </div>
-                </div>
-
-                <!-- Rewards -->
-                <div class="max-w-4xl mx-auto mb-16">
-                    <h3 class="text-2xl font-bold mb-4 text-center">The Rewards</h3>
-                    <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">Earn <span class="font-bold accent-color">2.5%</span> of your referral's project value as a service credit. The bigger the project they sign up for, the bigger your reward.</p>
-                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
-                        <div class="overflow-x-auto">
-                            <table class="w-full text-left">
-                                <thead>
-                                    <tr class="bg-[#132239] text-white">
-                                        <th class="py-4 px-6 font-semibold">Their project</th>
-                                        <th class="py-4 px-6 font-semibold">Your credit</th>
-                                        <th class="py-4 px-6 font-semibold accent-color">With Review Boost</th>
-                                    </tr>
-                                </thead>
-                                <tbody class="text-gray-600">
-                                    <tr class="border-b border-gray-100">
-                                        <td class="py-4 px-6">R5,000</td>
-                                        <td class="py-4 px-6 font-semibold text-[#132239]">R130</td>
-                                        <td class="py-4 px-6 font-bold accent-color">R230</td>
-                                    </tr>
-                                    <tr class="border-b border-gray-100">
-                                        <td class="py-4 px-6">R15,000</td>
-                                        <td class="py-4 px-6 font-semibold text-[#132239]">R380</td>
-                                        <td class="py-4 px-6 font-bold accent-color">R480</td>
-                                    </tr>
-                                    <tr class="border-b border-gray-100">
-                                        <td class="py-4 px-6">R30,000</td>
-                                        <td class="py-4 px-6 font-semibold text-[#132239]">R750</td>
-                                        <td class="py-4 px-6 font-bold accent-color">R850</td>
-                                    </tr>
-                                    <tr>
-                                        <td class="py-4 px-6">R65,000</td>
-                                        <td class="py-4 px-6 font-semibold text-[#132239]">R1,630</td>
-                                        <td class="py-4 px-6 font-bold accent-color">R1,730</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                    <p class="text-sm text-gray-500 text-center mt-4">Credits are rounded up to the nearest R10, always in your favour.</p>
-                </div>
-
-                <!-- Review Boost -->
-                <div class="max-w-4xl mx-auto mb-16">
-                    <div class="bg-white p-6 rounded-lg border-l-4 border-[#ff9e3d] shadow-sm">
-                        <h3 class="text-xl font-bold mb-2 text-[#132239]">The Review Boost</h3>
-                        <p class="text-gray-600 text-sm">Fill in our 60-second Quick-Review form and we'll add <span class="font-bold accent-color">R100</span> to every referral credit we issue you from then on. Every referral, every time, with no limit.</p>
-                        <p class="text-gray-600 text-sm mt-2">We send the form to all clients about a week after their project wraps up.</p>
-                    </div>
-                </div>
-
-                <!-- Terms Accordion -->
-                <div class="max-w-3xl mx-auto">
-                    <details class="bg-white rounded-lg shadow-sm border border-gray-200 group">
-                        <summary class="flex justify-between items-center p-6 cursor-pointer bg-gray-50 rounded-lg group-open:rounded-b-none group-open:bg-gray-100 transition">
-                            <div>
-                                <h4 class="font-bold text-[#132239]">The Details (Terms &amp; Conditions)</h4>
-                                <p class="text-sm text-gray-500 mt-1">Click to view eligibility, validity, and full rules.</p>
-                            </div>
-                            <span class="transform group-open:rotate-180 transition-transform duration-200">
-                                <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                            </span>
-                        </summary>
-                        <div class="p-6 text-sm text-gray-600 space-y-4 border-t border-gray-200">
-                            <div>
-                                <strong class="text-gray-800">Referral rewards:</strong> You'll get a service credit worth 2.5% of your referral's project value: the price at the time they book, before any discount. If their project grows later, the credit stays based on the original booking. We round up to the nearest R10. If you've completed our Quick-Review form, we add R100 to every credit we issue you from then on.
-                            </div>
-
-                            <div>
-                                <strong class="text-gray-800">Who can take part:</strong> Anyone who has booked a project with us, past or present. You can't refer yourself, and you can't claim a credit on a project you're paying for.
-                            </div>
-
-                            <div>
-                                <strong class="text-gray-800">Which referrals count:</strong> A new client is someone who hasn't booked or paid for a service with us before. We need to hear about the referral before or at the time they book, either from them or from you. We can't add credits for projects that are already underway or finished.
-                            </div>
-
-                            <div>
-                                <strong class="text-gray-800">What you get:</strong> Your reward is a service credit, not cash, and we can't pay it out. It's yours to use on your own projects and can't be passed on to someone else.
-                            </div>
-
-                            <div>
-                                <strong class="text-gray-800">How you use it:</strong> We put your credit towards your next invoice automatically. If the credit is worth more than the invoice, the balance stays on your account for next time. Where you have more than one credit, we use the oldest first. A credit keeps its original expiry date even if part of it rolls over.
-                            </div>
-
-                            <div>
-                                <strong class="text-gray-800">When a credit can change:</strong> Your credit depends on the referred project going ahead. If it's cancelled and we refund the deposit, we'll cancel the credit too. If the project stops partway, we'll adjust the credit to match what was actually paid. If you've already used the credit by then, it stays used and we won't ask for it back.
-                            </div>
-
-                            <div>
-                                <strong class="text-gray-800">How long you have:</strong> Credits last 12 months from the day we issue them, so you have a full year to put one towards a project. Once a credit expires we can't bring it back.
-                            </div>
-
-                            <div>
-                                <strong class="text-gray-800">Keeping track:</strong> When you earn a credit we'll send you a credit note with the amount and the expiry date on it. You can also ask us for a statement of your account at any time to see your balance.
-                            </div>
-
-                            <div>
-                                <strong class="text-gray-800">Changes to the programme:</strong> We may change or end this programme at any time. If we do, any credits you've already earned stay valid, and if you've unlocked the review boost we'll honour it on referrals you've already made.
-                            </div>
-
-                            <div>
-                                <strong class="text-gray-800">Abuse:</strong> If we think someone is gaming the programme or claiming credits they haven't earned, we may withhold them.
-                            </div>
-
-                            <p class="italic mt-4 text-xs text-gray-500">Thank you for being a valued part of the SciBorg community.</p>
-                            <p class="text-xs text-gray-400">Last updated 26 July 2026</p>
-                        </div>
-                    </details>
-                </div>
-            </div>
-        </section>
-
-        <!-- Testimonials Section -->        <section id="testimonials" class="py-20 hero-bg">            <div class="container mx-auto px-6">                <h2 class="section-title text-4xl md:text-5xl font-bold mb-6 text-center relative pb-4 text-white">What Our Clients Say</h2>                <p class="text-lg mb-20 text-center max-w-3xl mx-auto text-gray-300">We're proud to have helped researchers across South Africa achieve their goals.</p>                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">                    <div class="bg-white/10 p-8 rounded-lg shadow-lg">                        <p class="text-lg italic text-gray-200 leading-relaxed">"Gosh I wish I had found your company sooner!"</p>                        <p class="mt-4 font-bold text-gray-100 text-right">- MMed Student</p>                    </div>                    <div class="bg-white/10 p-8 rounded-lg shadow-lg">                        <p class="text-lg italic text-gray-200 leading-relaxed">"I've told all my colleagues about how amazing you guys are!"</p>                        <p class="mt-4 font-bold text-gray-100 text-right">- MMed Student</p>                    </div>                </div>            </div>        </section>
-        <!-- Contact Section -->        <section id="contact" class="py-20 bg-white">            <div class="container mx-auto px-6 text-center">                <h2 class="section-title text-4xl md:text-5xl font-bold mb-6 text-center relative pb-4">Ready to Finalise Your Thesis or Publication?</h2>                <p class="text-lg mb-20 text-center max-w-3xl mx-auto text-gray-600">Contact us today for a free consultation and a personalised quote. Let's turn your hard work into a submission-ready thesis or a high-impact publication.</p>                <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6">                    <a href="mailto:admin@sciborgcommunications.com" class="inline-flex items-center justify-center accent-bg text-[#132239] font-bold py-3 px-6 rounded-lg accent-bg-hover transition duration-300 w-full md:w-auto">                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>                        Email Us                    </a>                    <a href="https://wa.me/27638423112" target="_blank" class="inline-flex items-center justify-center bg-green-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-green-600 transition duration-300 w-full md:w-auto">                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99 0-3.903-.52-5.586-1.456l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.451-4.437-9.887-9.888-9.888-5.451 0-9.887 4.436-9.888 9.888.001 2.228.651 4.315 1.731 6.086l.001.004 4.919 1.641.77.464zm12.383-7.564c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>                        Chat on WhatsApp                    </a>                    <a href="tel:+27638423112" class="inline-flex items-center justify-center hero-bg text-white font-bold py-3 px-6 rounded-lg hover:bg-gray-700 transition duration-300 w-full md:w-auto">                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>                        Call Us                    </a>                </div>            </div>        </section>    </main>
-    <!-- Footer -->    <footer class="bg-gray-800 text-gray-400 py-6">        <div class="container mx-auto px-6 text-center">             <div class="flex flex-col md:flex-row justify-center items-center space-y-2 md:space-y-0 md:space-x-6 mb-4">                <a href="mailto:admin@sciborgcommunications.com" class="hover:text-white transition duration-300">admin@sciborgcommunications.com</a>                <span class="hidden md:inline">|</span>                <a href="tel:+27638423112" class="hover:text-white transition duration-300">+27 63 842 3112</a>            </div>
-            <!-- Social Media Icons -->            <div class="flex justify-center space-x-6 mb-4">                <a href="https://www.facebook.com/p/SciBorg-Communications-61579367365875/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-gray-400 hover:opacity-80 transition duration-300">                    <img src="./facebook-icon.png" alt="Facebook Icon" class="w-6 h-6">                </a>                <a href="https://www.instagram.com/sciborgcomms/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-gray-400 hover:opacity-80 transition duration-300">                    <img src="./instagram-icon.png" alt="Instagram Icon" class="w-6 h-6">                </a>                <a href="https://linkedin.com/company/sciborg-communications" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-gray-400 hover:opacity-80 transition duration-300">                    <img src="./linkedin-icon.svg" alt="LinkedIn Icon" class="w-6 h-6">                </a>            </div>
-            <p class="text-sm">&copy; <span id="year"></span> SciBorg Communications. All Rights Reserved.</p>        </div>    </footer>
+    <!-- Old homepage anchors now live on the postgraduate page -->
     <script>
-        document.addEventListener('DOMContentLoaded', (event) => {
-            // Hamburger Menu Toggle
-            const menuBtn = document.getElementById('menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const openIcon = document.getElementById('menu-open-icon');
-            const closeIcon = document.getElementById('menu-close-icon');
-            const mobileMenuLinks = document.querySelectorAll('.mobile-menu-link');
-
-            const toggleMenu = () => {
-                mobileMenu.classList.toggle('hidden');
-                openIcon.classList.toggle('hidden');
-                closeIcon.classList.toggle('hidden');
-            };
-
-            menuBtn.addEventListener('click', toggleMenu);
-            // Close menu when a link is clicked
-            mobileMenuLinks.forEach(link => {
-                link.addEventListener('click', () => {
-                    if (!mobileMenu.classList.contains('hidden')) {
-                        toggleMenu();
-                    }
-                });
-            });
-
-            // Footer Year
-            document.getElementById('year').textContent = new Date().getFullYear();
-        });
+        (function () {
+            var moved = { '#refer-and-earn': 'postgraduate.html#refer', '#services': 'postgraduate.html#services', '#process': 'postgraduate.html#process' };
+            if (moved[location.hash]) location.replace(moved[location.hash]);
+            if (location.hash === '#about') history.replaceState(null, '', '#team');
+        })();
+        document.documentElement.classList.add('js');
     </script>
 
-    <!-- GoatCounter Analytics -->
-    <script data-goatcounter="https://sciborg.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+    <!-- SEO Meta Tags -->
+    <title>Masters &amp; PhD Thesis and Publication Support in South Africa | SciBorg Communications</title>
+    <meta name="description" content="SciBorg Communications offers expert academic writing, editing, and publication support for Masters and PhD students in South Africa. We help turn your research into a high-quality thesis, dissertation, or publication.">
+    <meta name="keywords" content="academic writing, publication support, postgraduate, masters thesis, phd thesis, dissertation help, thesis editing, manuscript preparation, medical writing, scientific editing, South Africa, research publication">
+    <meta name="author" content="SciBorg Communications">
+    <link rel="canonical" href="https://sciborgcommunications.com/">
 
-</body></html>
+    <!-- Favicon Links -->
+    <link rel="icon" href="./sciborg-favicon.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./sciborg-favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./sciborg-favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./sciborg-favicon.png">
 
+    <!-- Open Graph Meta Tags (for social sharing on Facebook, LinkedIn, etc.) -->
+    <meta property="og:title" content="Masters &amp; PhD Thesis and Publication Support | SciBorg Communications">
+    <meta property="og:description" content="Expert academic writing and publication support for Masters and PhD students in South Africa.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sciborgcommunications.com/">
+    <meta property="og:image" content="https://sciborgcommunications.com/sciborg-social-preview.png">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Masters &amp; PhD Thesis and Publication Support | SciBorg Communications">
+    <meta name="twitter:description" content="Expert academic writing and publication support for Masters and PhD students in South Africa.">
+    <meta name="twitter:image" content="https://sciborgcommunications.com/sciborg-social-preview.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/sciborg.css">
+
+    <!-- JSON-LD Structured Data for Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "SciBorg Communications",
+      "telephone": "+27638423112",
+      "email": "admin@sciborgcommunications.com",
+      "description": "Medical and scientific communications in South Africa: writing, editing, statistics and design support for postgraduate researchers and industry, from protocol to journal publication.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ZA"
+      },
+      "url": "https://sciborgcommunications.com/",
+      "logo": "https://sciborgcommunications.com/SciBorg_logo.svg",
+      "image": "https://sciborgcommunications.com/sciborg-social-preview.png",
+      "sameAs": [
+        "https://linkedin.com/company/sciborg-communications",
+        "https://www.facebook.com/p/SciBorg-Communications-61579367365875/",
+        "https://www.instagram.com/sciborgcomms/"
+      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "South Africa"
+      }
+    }
+    </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="site-header__inner">
+        <a class="brand" href="index.html" aria-label="SciBorg Communications home">
+            <img src="SciBorg_logo.svg" alt="SciBorg Communications" width="192" height="64">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+            <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Main">
+            <a href="postgraduate.html">Postgraduate</a>
+            <a href="industry.html">Industry</a>
+            <a href="#work">Published Work</a>
+            <a href="#team">About</a>
+            <a href="#insights">Insights</a>
+            <a class="btn btn--primary btn--sm" href="#contact">Get in touch</a>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+<section class="hero hero--home">
+    <svg class="hero__net" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <g class="sb-drift">
+            <g class="sb-lines" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.3" fill="none">
+                <path d="M40 90 L230 170 L170 350 L370 440 L300 620"/>
+                <path d="M230 170 L430 100 L530 270 L370 440"/>
+                <path d="M1400 70 L1220 190 L1270 370 L1080 460 L1160 620"/>
+                <path d="M1220 190 L1020 110 L930 290 L1080 460"/>
+                <path d="M530 270 L700 580 L930 290"/>
+                <path d="M430 100 L720 40 L1020 110"/>
+            </g>
+            <g class="sb-signal" stroke="#FF9E3D" stroke-width="3" stroke-linecap="round" fill="none">
+                <path d="M40 90 L230 170 L170 350 L370 440 L300 620"/>
+                <path d="M1400 70 L1220 190 L1270 370 L1080 460 L1160 620" style="animation-delay: -2.5s"/>
+                <path d="M430 100 L720 40 L1020 110" style="animation-delay: -4.5s; animation-duration: 5s"/>
+                <path d="M530 270 L700 580 L930 290" style="animation-delay: -1s; animation-duration: 6s"/>
+            </g>
+            <g fill="#FFFFFF" fill-opacity="0.2">
+                <circle cx="40" cy="90" r="5"/><circle cx="230" cy="170" r="7"/><circle cx="170" cy="350" r="5"/>
+                <circle cx="430" cy="100" r="4"/><circle cx="530" cy="270" r="5"/><circle cx="720" cy="40" r="4"/>
+                <circle cx="1400" cy="70" r="5"/><circle cx="1270" cy="370" r="5"/><circle cx="1020" cy="110" r="4"/>
+                <circle cx="930" cy="290" r="5"/><circle cx="700" cy="580" r="5"/>
+            </g>
+            <circle class="sb-pulse" cx="370" cy="440" r="8" fill="#FF9E3D"/>
+            <circle class="sb-pulse" cx="1220" cy="190" r="7" fill="#FF9E3D" style="animation-delay: 1.2s"/>
+            <circle class="sb-pulse" cx="1080" cy="460" r="8" fill="#FF9E3D" style="animation-delay: 2.4s"/>
+        </g>
+    </svg>
+    <div class="hero__inner hero__inner--center">
+        <h1 class="hero__title hero__title--xl sb-hero-in">SciBorg</h1>
+        <p class="hero__tagline hero__tagline--xl sb-hero-in sb-delay-1">Abstract ideas. <span class="hl">Concrete results.</span></p>
+        <p class="hero__sub sb-hero-in sb-delay-2">Medical and scientific communications for researchers and industry.</p>
+        <div class="btn-row btn-row--center sb-hero-in sb-delay-3">
+            <a class="btn btn--primary" href="#paths">Learn more</a>
+            <a class="btn btn--outline-light" href="#work">See our work</a>
+        </div>
+    </div>
+</section>
+
+<section id="paths" class="paths" aria-label="Who we help">
+    <div class="paths__grid">
+        <a href="postgraduate.html" class="path-card lift">
+            <span class="path-card__title">Postgraduate Research</span>
+            <span class="path-card__tagline">Off the hard drive. <span class="hl">Into the journal.</span></span>
+            <span class="path-card__text">Protocols, research reports, statistics and publication for MMed, MSc and PhD candidates.</span>
+            <span class="more">Learn more <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a href="industry.html" class="path-card path-card--navy lift">
+            <span class="path-card__title">Industry Publications</span>
+            <span class="path-card__tagline">Make an impact. <span class="hl">Factor us in.</span></span>
+            <span class="path-card__text">GPP-aligned manuscripts, abstracts and posters for pharma, medtech and research organisations.</span>
+            <span class="more">Learn more <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+    </div>
+</section>
+
+<section class="trust" aria-label="Why SciBorg">
+    <ul class="trust__list reveal">
+        <li><a href="https://www.ismpp.org/gpp-2022" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none">Good Publication Practice (GPP) aligned</a></li>
+        <li>Global medical-communications experience</li>
+        <li>Writing, statistics and design in one team</li>
+    </ul>
+</section>
+
+<section id="work" class="section">
+    <div class="wrap stack-lg">
+        <div class="heading heading--split reveal">
+            <div class="heading">
+                <h2 class="h2">Published Work</h2>
+                <p class="tagline">The proof is in the <span class="hl">publishing.</span></p>
+            </div>
+            <!-- PLACEHOLDER: point this at a publications page once one exists -->
+            <a href="#work" style="font-weight: 700">View all publications</a>
+        </div>
+        <!-- PLACEHOLDER: replace with 3 to 6 real articles (title, journal, year, DOI link) -->
+        <div class="card-row">
+            <article class="card lift reveal is-placeholder">
+                <div class="card__meta"><span class="tag tag--mmed">MMed</span><span>[Year]</span></div>
+                <h3 class="card__title">[Article title as published]</h3>
+                <div class="card__journal">[Journal name]</div>
+                <div class="card__authors">[First author] et al.</div>
+                <a class="card__link" href="#work">Read the article</a>
+            </article>
+            <article class="card lift reveal is-placeholder">
+                <div class="card__meta"><span class="tag tag--mmed">MMed</span><span>[Year]</span></div>
+                <h3 class="card__title">[Article title as published]</h3>
+                <div class="card__journal">[Journal name]</div>
+                <div class="card__authors">[First author] et al.</div>
+                <a class="card__link" href="#work">Read the article</a>
+            </article>
+            <article class="card lift reveal is-placeholder">
+                <div class="card__meta"><span class="tag tag--industry">Industry</span><span>[Year]</span></div>
+                <h3 class="card__title">[Article or congress poster title]</h3>
+                <div class="card__journal">[Journal or congress]</div>
+                <div class="card__authors">[First author] et al.</div>
+                <a class="card__link" href="#work">Read the article</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="team" class="section section--white">
+    <!-- PLACEHOLDER: co-founder photo, name, credentials and bio -->
+    <div class="wrap team">
+        <div class="team__photo reveal is-placeholder">
+            <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="330" cy="80" r="140" fill="#FF9E3D" fill-opacity="0.18"/><circle cx="200" cy="200" r="70" fill="#C9D1DC"/><path d="M70 500 C80 360 320 360 330 500 Z" fill="#C9D1DC"/></svg>
+            <span class="team__photo-label">[Co-founder photo]</span>
+        </div>
+        <div class="team__body reveal">
+            <h2 class="h2">[Co-founder name]</h2>
+            <p class="tagline">Experience you can <span class="hl">cite.</span></p>
+            <p class="team__role">Co-founder, [Title] · [Post-nominals]</p>
+            <p class="team__bio">[Two or three sentences: background in global medical communications, therapy areas, publications led, and why SciBorg was started.]</p>
+            <div class="badges">
+                <span>[Degree, institution]</span>
+                <span>[Certification]</span>
+                <span>[Years] years in medical communications</span>
+            </div>
+            <a class="btn btn--navy" href="https://linkedin.com/company/sciborg-communications" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>Connect on LinkedIn</a>
+        </div>
+    </div>
+</section>
+
+<section id="testimonials" class="section section--navy section--center on-dark">
+    <div class="wrap" style="display: flex; flex-direction: column; align-items: center; gap: 48px">
+        <div class="heading heading--center reveal">
+            <h2 class="h2">Testimonials</h2>
+            <p class="tagline">Peer <span class="hl">reviewed.</span></p>
+        </div>
+        <div class="quotes">
+            <figure class="quote lift reveal"><blockquote>"Gosh I wish I had found your company sooner!"</blockquote><figcaption>MMed Student</figcaption></figure>
+            <figure class="quote lift reveal"><blockquote>"I've told all my colleagues about how amazing you guys are!"</blockquote><figcaption>MMed Student</figcaption></figure>
+            <!-- PLACEHOLDER: first industry client quote -->
+            <figure class="quote lift reveal is-placeholder"><blockquote>[Quote from your first industry client]</blockquote><figcaption>[Role, company type]</figcaption></figure>
+        </div>
+    </div>
+</section>
+
+<section id="insights" class="section">
+    <div class="wrap stack-lg">
+        <div class="heading reveal">
+            <h2 class="h2">Insights</h2>
+            <p class="tagline">Notes from the <span class="hl">lab.</span></p>
+        </div>
+        <!-- PLACEHOLDER: link each card to a real article -->
+        <div class="card-row">
+            <a href="#insights" class="card card--wide lift reveal is-placeholder"><span class="card__kicker">Postgraduate</span><span class="card__title card__title--lg">How to turn your MMed research report into a journal article</span><span class="card__summary">[Short summary]</span></a>
+            <a href="#insights" class="card card--wide lift reveal is-placeholder"><span class="card__kicker">Statistics</span><span class="card__title card__title--lg">Choosing the right test for your data</span><span class="card__summary">[Short summary]</span></a>
+            <a href="#insights" class="card card--wide lift reveal is-placeholder"><span class="card__kicker">Industry</span><span class="card__title card__title--lg">What GPP 2022 means for your next publication plan</span><span class="card__summary">[Short summary]</span></a>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section section--white section--center section--contact">
+    <div class="wrap wrap--narrow heading heading--center reveal">
+        <h2 class="h2">Get in Touch</h2>
+        <p class="tagline">A sight for sore <span class="hl">theses.</span></p>
+        <p class="lede">The first conversation is free, for researchers and companies alike.</p>
+        <div class="btn-row btn-row--center btn-row--tight">
+            <a class="btn btn--primary" href="mailto:admin@sciborgcommunications.com">Email us</a>
+            <a class="btn btn--navy" href="https://wa.me/27638423112" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="site-footer__top">
+            <div class="site-footer__brand">
+                <span class="site-footer__line">We've got your back matter.</span>
+                <span style="font-size: 15px">Medical and scientific communications, South Africa.</span>
+            </div>
+            <div class="site-footer__cols">
+                <div class="site-footer__col"><span class="site-footer__head">Services</span><a href="postgraduate.html">Postgraduate Research</a><a href="industry.html">Industry Publications</a><a href="postgraduate.html#refer">Refer &amp; Earn</a></div>
+                <div class="site-footer__col"><span class="site-footer__head">Company</span><a href="#work">Published Work</a><a href="#team">About</a><a href="#insights">Insights</a></div>
+                <div class="site-footer__col"><span class="site-footer__head">Contact</span><a href="mailto:admin@sciborgcommunications.com">admin@sciborgcommunications.com</a><a href="tel:+27638423112">+27 63 842 3112</a></div>
+                <div class="site-footer__col"><span class="site-footer__head">Follow</span><a href="https://linkedin.com/company/sciborg-communications" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/p/SciBorg-Communications-61579367365875/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/sciborgcomms/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </div>
+        </div>
+        <div class="site-footer__bottom">© <span data-year>2026</span> SciBorg Communications. All rights reserved.</div>
+    </div>
+</footer>
+
+<script src="assets/sciborg.js" defer></script>
+
+<!-- GoatCounter Analytics -->
+<script data-goatcounter="https://sciborg.goatcounter.com/count"
+    async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
