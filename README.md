@@ -8,6 +8,7 @@ The SciBorg Communications website (sciborgcommunications.com), served by GitHub
 - `industry.html`: industry publication support
 - `referral.html`, `review.html`: short links that redirect (Refer & Earn section, Quick-Review form)
 - `privacy.html`: POPIA privacy policy, linked from every footer. If you start collecting new kinds of information (e.g. a form or newsletter), update it and its "Last updated" date. Long-form text uses the `.prose` style in `assets/sciborg.css`.
+- `terms.html`: website terms of use, linked from every footer. Uses the same `.prose` style.
 - `404.html`: shown for any address that doesn't exist. Its links and file paths start with `/` because it can appear at any depth.
 
 ## Search engines
