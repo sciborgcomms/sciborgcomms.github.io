@@ -25,3 +25,7 @@ These sections are built but switched off with a `hidden` attribute until the co
 - **Insights** (`index.html#insights`): links to real articles.
 
 After switching a section on, add its link back to the menu (also marked `PENDING` in each page's header).
+
+## Browser-tab icon
+
+`assets/icons/` holds the tab icon, cut from the brain badge in `assets/logo/sciborg-logo.svg`: `favicon.svg` (modern browsers), `favicon-32.png` and `favicon-16.png` (fallbacks), `apple-touch-icon.png` (iPhone home screen, on an off-white square) and `icon-512.png` (large copy for future use). The old `sciborg-favicon.png` is kept in the repo but no longer linked from the main pages.
