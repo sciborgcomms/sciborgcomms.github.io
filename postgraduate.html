@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#132239">
     <script>document.documentElement.classList.add('js');</script>
 
     <!-- SEO Meta Tags -->
@@ -38,7 +40,6 @@
 </head>
 <body class="page-postgraduate">
 <a class="skip-link" href="#main">Skip to content</a>
-
 <div class="announce"><b>Refer &amp; Earn:</b> recommend a colleague and earn 2.5% of their project value as credit. <a href="#refer">How it works</a></div>
 
 <header class="site-header">
@@ -53,8 +54,11 @@
         <nav class="nav" id="site-nav" aria-label="Main">
             <a href="postgraduate.html" aria-current="page">Postgraduate</a>
             <a href="industry.html">Industry</a>
+            <a href="index.html#about">About</a>
+            <a href="#refer">Refer &amp; Earn</a>
+            <!-- PENDING: add these back once the sections below are switched on
             <a href="index.html#work">Published Work</a>
-            <a href="index.html#team">About</a>
+            <a href="index.html#insights">Insights</a> -->
             <a class="btn btn--primary btn--sm" href="#contact">Free consultation</a>
         </nav>
     </div>
@@ -83,7 +87,7 @@
             <p class="hero__sub sb-hero-in sb-delay-2">Writing, statistics and publication support for MMed, MSc and PhD candidates.</p>
             <div class="btn-row sb-hero-in sb-delay-3">
                 <a class="btn btn--primary" href="#contact">Book a consultation</a>
-                <a class="btn btn--outline-light" href="#services">Learn more</a>
+                <a class="btn btn--outline-light" href="#services">Explore services</a>
             </div>
         </div>
         <ol class="timeline sb-hero-in sb-delay-4" aria-label="Your research journey">
@@ -97,34 +101,39 @@
 
 <section id="services" class="services" aria-label="Services">
     <div class="service-grid">
-        <a href="#contact" class="service-card service-card--featured lift reveal">
+        <article class="service-card service-card--featured reveal">
             <span class="service-card__badge">Best value</span>
             <h2 class="service-card__title">Start-to-Finish</h2>
-            <span class="service-card__tagline">From proposal to <span class="hl">publication.</span></span>
-            <span class="service-card__text">Protocol, statistics, research report, defence slides and manuscript, with alignment calls at every stage.</span>
-            <span class="service-card__cta">Request a quote</span>
-        </a>
-        <a href="#contact" class="service-card lift reveal">
+            <p class="service-card__tagline" style="margin:0">From proposal to <span class="hl">publication.</span></p>
+            <p class="service-card__text">Dedicated support for your whole project, from protocol to research report and journal submission, with alignment calls at every stage.</p>
+            <details class="included"><summary>What’s included <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ul><li>Full scientific and writing support</li><li>Submission-ready protocol and research report</li><li>Alignment calls at each stage</li><li>Complex statistical modelling and analysis</li><li>Protocol and defence slide decks</li><li>Manuscript draft development</li><li>Plain language summary</li></ul></details>
+            <div class="service-card__cta"><a class="btn btn--primary btn--sm" href="#contact">Request a quote</a></div>
+        </article>
+        <article class="service-card reveal">
             <h2 class="service-card__title service-card__title--offset">Editorial Review</h2>
-            <span class="service-card__tagline">Write it right. <span class="hl">Cite it right.</span></span>
-            <span class="service-card__text">Structure, academic tone and referencing for a single protocol, chapter or manuscript.</span>
-            <span class="service-card__cta">Request a quote</span>
-        </a>
-        <a href="#contact" class="service-card service-card--dark lift reveal">
+            <p class="service-card__tagline" style="margin:0">Write it right. <span class="hl">Cite it right.</span></p>
+            <p class="service-card__text">Targeted support for a single protocol, chapter or manuscript.</p>
+            <details class="included"><summary>What’s included <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ul><li>Copy editing and structure</li><li>Academic tone and style</li><li>Literature review enhancement</li><li>Argument and content analysis</li><li>Drafting support for sections</li><li>Table and figure captions</li><li>Table and figure design</li><li>Citation and reference formatting</li><li>Reference accuracy check</li><li>Strategic scientific input</li><li>Strategic alignment call</li><li>Plain language summary</li></ul></details>
+            <div class="service-card__cta"><a class="btn btn--primary btn--sm" href="#contact">Request a quote</a></div>
+        </article>
+        <article class="service-card service-card--dark reveal">
             <span class="deco deco--p" aria-hidden="true">p&lt;0.05</span>
             <h2 class="service-card__title service-card__title--offset">Statistics</h2>
-            <span class="service-card__tagline">Statistically significant <span class="hl">support.</span></span>
-            <span class="service-card__text">From descriptive analysis to multivariable and survival models, with publication-ready tables and figures.</span>
-            <span class="service-card__cta">Request a quote</span>
-        </a>
-        <a href="#contact" class="service-card service-card--dark lift reveal">
+            <p class="service-card__tagline" style="margin:0">Statistically significant <span class="hl">support.</span></p>
+            <p class="service-card__text">Turn raw data into a clear, robust result, from descriptive analysis to multivariable and survival models.</p>
+            <details class="included"><summary>What’s included <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ul><li>Descriptive statistics and testing</li><li>Multivariable modelling: linear, logistic, survival (Cox)</li><li>Identification of independent predictors</li><li>Publication-ready tables, graphs and visuals</li><li>Concise reports and interpretation</li></ul></details>
+            <div class="service-card__cta"><a class="btn btn--primary btn--sm" href="#contact">Request a quote</a></div>
+        </article>
+        <article class="service-card service-card--dark reveal">
             <span class="deco deco--bars" aria-hidden="true"><span></span><span></span><span></span></span>
             <h2 class="service-card__title service-card__title--offset">Figures &amp; Presentations</h2>
-            <span class="service-card__tagline">Make your findings <span class="hl">impossible to miss.</span></span>
-            <span class="service-card__text">Defence slides, conference posters and infographics.</span>
-            <span class="service-card__cta">Request a quote</span>
-        </a>
+            <p class="service-card__tagline" style="margin:0">Make your findings <span class="hl">impossible to miss.</span></p>
+            <p class="service-card__text">Clear, powerful visuals that give your research the attention it deserves.</p>
+            <details class="included"><summary>What’s included <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ul><li>Slide deck design, including protocol and defence presentations</li><li>Conference poster design</li><li>Infographic design</li></ul></details>
+            <div class="service-card__cta"><a class="btn btn--primary btn--sm" href="#contact">Request a quote</a></div>
+        </article>
     </div>
+    <p class="services__note">Services are grouped into tiers and depend on your package. Contact us for a free consultation and a quote tailored to your project.</p>
 </section>
 
 <section id="process" class="section">
@@ -135,15 +144,28 @@
         </div>
         <ol class="steps">
             <li class="reveal"><span class="steps__num">1</span><span class="steps__title">Consultation</span><span class="steps__text">A free chat about your project and goals.</span></li>
-            <li class="reveal"><span class="steps__num">2</span><span class="steps__title">Agreement</span><span class="steps__text">A detailed quote for your approval.</span></li>
-            <li class="reveal"><span class="steps__num">3</span><span class="steps__title">Commencement</span><span class="steps__text">Your deposit secures the booking.</span></li>
+            <li class="reveal"><span class="steps__num">2</span><span class="steps__title">Agreement</span><span class="steps__text">A detailed quote and agreement for your approval.</span></li>
+            <li class="reveal"><span class="steps__num">3</span><span class="steps__title">Commencement</span><span class="steps__text">Your deposit secures the booking and work begins.</span></li>
             <li class="reveal"><span class="steps__num">4</span><span class="steps__title">Collaboration</span><span class="steps__text">We draft, you review, we revise.</span></li>
-            <li class="reveal"><span class="steps__num">5</span><span class="steps__title">Finalisation</span><span class="steps__text">Final payment on delivery.</span></li>
+            <li class="reveal"><span class="steps__num">5</span><span class="steps__title">Finalisation</span><span class="steps__text">Final payment on delivery of your documents.</span></li>
         </ol>
     </div>
 </section>
 
-<section id="refer" class="refer-section">
+<section id="testimonials" class="section section--band section--center on-dark">
+    <div class="wrap center-col">
+        <div class="heading heading--center reveal">
+            <h2 class="h2">Testimonials</h2>
+            <p class="tagline">Peer <span class="hl">reviewed.</span></p>
+        </div>
+        <div class="quotes">
+            <figure class="quote lift reveal"><blockquote>"Gosh I wish I had found your company sooner!"</blockquote><figcaption>MMed Student</figcaption></figure>
+            <figure class="quote lift reveal"><blockquote>"I've told all my colleagues about how amazing you guys are!"</blockquote><figcaption>MMed Student</figcaption></figure>
+        </div>
+    </div>
+</section>
+
+<section id="refer" class="refer-section" style="padding-top: 112px">
     <div class="refer reveal">
         <div class="refer__top">
             <div class="refer__copy heading">
@@ -190,7 +212,7 @@
         <details class="terms">
             <summary>
                 <span><b>The details (terms &amp; conditions)</b><small>Eligibility, validity and full rules.</small></span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#132239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
             </summary>
             <div class="terms__body">
                 <p><strong>Referral rewards:</strong> You'll get a service credit worth 2.5% of your referral's project value: the price at the time they book, before any discount. If their project grows later, the credit stays based on the original booking. We round up to the nearest R10. If you've completed our Quick-Review form, we add R100 to every credit we issue you from then on.</p>
@@ -203,35 +225,44 @@
                 <p><strong>Keeping track:</strong> When you earn a credit we'll send you a credit note with the amount and the expiry date on it. You can also ask us for a statement of your account at any time to see your balance.</p>
                 <p><strong>Changes to the programme:</strong> We may change or end this programme at any time. If we do, any credits you've already earned stay valid, and if you've unlocked the review boost we'll honour it on referrals you've already made.</p>
                 <p><strong>Abuse:</strong> If we think someone is gaming the programme or claiming credits they haven't earned, we may withhold them.</p>
-                <p style="font-style: italic; font-size: 13px; color: var(--sb-muted)">Thank you for being a valued part of the SciBorg community.</p>
-                <p style="font-size: 13px; color: var(--sb-muted); margin: 0">Last updated 26 July 2026</p>
+                <p class="refer__note">Thank you for being a valued part of the SciBorg community.</p>
+                <p class="refer__note" style="font-style: normal; margin: 0">Last updated 26 July 2026</p>
             </div>
         </details>
     </div>
 </section>
 
-<section id="contact" class="section section--navy section--center section--contact on-dark">
+<section id="contact" class="section section--band section--center section--contact on-dark">
     <div class="wrap wrap--narrow heading heading--center reveal">
         <h2 class="h2">Free Consultation</h2>
         <p class="tagline">A sight for sore <span class="hl">theses.</span></p>
         <p class="lede">Tell us about your project and get a personalised quote.</p>
         <div class="btn-row btn-row--center btn-row--tight">
-            <a class="btn btn--primary" href="mailto:admin@sciborgcommunications.com">Email us</a>
-            <a class="btn btn--white" href="https://wa.me/27638423112" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+            <a class="btn btn--primary" href="mailto:admin@sciborgcommunications.com?subject=Free%20consultation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email us</a>
+            <a class="btn btn--white" href="https://wa.me/27638423112" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8a4 4 0 0 1-2.1-2.1l.8-1-1-2z"/></svg>Chat on WhatsApp</a>
         </div>
+        <p class="contact-lines"><a href="mailto:admin@sciborgcommunications.com">admin@sciborgcommunications.com</a> · <a href="tel:+27638423112">+27 63 842 3112</a> (phone and WhatsApp)</p>
     </div>
 </section>
 
 </main>
 
-<footer class="site-footer site-footer--simple">
-    <div class="wrap site-footer__bar">
-        <span class="site-footer__brandline"><img class="site-footer__logo site-footer__logo--sm" src="assets/logo/sciborg-logo-on-dark.svg" alt="SciBorg Communications" width="104" height="36"><span class="site-footer__line">We've got your back matter.</span></span>
-        <span class="site-footer__links">
-            <a href="industry.html">Industry Publications</a>
-            <a href="index.html">Back to home</a>
-            <span>© <span data-year>2026</span> SciBorg Communications</span>
-        </span>
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="site-footer__top">
+            <div class="site-footer__brand">
+                <img class="site-footer__logo" src="assets/logo/sciborg-logo-on-dark.svg" alt="SciBorg Communications" width="138" height="48">
+                <span class="site-footer__line">We've got your back matter.</span>
+                <span style="font-size: 15px">Medical and scientific communications, South Africa.</span>
+            </div>
+            <div class="site-footer__cols">
+                <div class="site-footer__col"><span class="site-footer__head">Services</span><a href="postgraduate.html">Postgraduate Research</a><a href="industry.html">Industry Publications</a><a href="postgraduate.html#refer">Refer &amp; Earn</a></div>
+                <div class="site-footer__col"><span class="site-footer__head">Company</span><a href="index.html#about">About</a><a href="index.html#testimonials">Testimonials</a><a href="https://www.ismpp.org/gpp-2022" target="_blank" rel="noopener noreferrer">GPP guidelines</a></div>
+                <div class="site-footer__col"><span class="site-footer__head">Contact</span><a href="mailto:admin@sciborgcommunications.com">admin@sciborgcommunications.com</a><a href="tel:+27638423112">+27 63 842 3112</a><a href="https://wa.me/27638423112" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+                <div class="site-footer__col"><span class="site-footer__head">Follow</span><a href="https://linkedin.com/company/sciborg-communications" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/p/SciBorg-Communications-61579367365875/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/sciborgcomms/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+            </div>
+        </div>
+        <div class="site-footer__bottom"><span>© <span data-year>2026</span> SciBorg Communications. All rights reserved.</span><span>Good Publication Practice (GPP) aligned</span></div>
     </div>
 </footer>
 
