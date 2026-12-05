@@ -643,3 +643,17 @@ a.card:hover { color: var(--text); }
 .prose li { margin-bottom: 6px; }
 .prose strong { color: var(--heading); }
 .prose__updated { color: var(--muted); font-size: 15px; margin-top: 8px; }
+
+/* Published Work cards: the journal leads, status and link sit at the bottom */
+.pub { gap: 12px; }
+.pub__journal {
+  font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; line-height: 1.35;
+  color: var(--hl-small); padding-left: 12px; border-left: 3px solid var(--sb-orange);
+}
+.pub__roles { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.pub__roles li { font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; background: var(--tag-b-bg); color: var(--tag-b-text); }
+.pub__foot { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+.pub__foot .card__link, .pub__foot .card__status { margin-top: 0; display: inline-flex; align-items: center; gap: 6px; }
+.pub__status { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.pub__status--live { color: #2E8B57; }
+@media (prefers-color-scheme: dark) { .pub__status--live { color: #6FCF97; } }

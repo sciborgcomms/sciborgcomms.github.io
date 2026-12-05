@@ -25,7 +25,13 @@ The SciBorg Communications website (sciborgcommunications.com), served by GitHub
   - Replace those two files to update the logo everywhere. The `-original` files are the uncropped exports.
 
 ## Published Work
-`index.html#work` lists client articles. To add one, copy an `<article>` card. The South African Orthopaedic Journal paper is shown as in press with no author or link: add both once it is published.
+`index.html#work` lists client articles, newest first. To add one, copy an `<article class="card pub">` block:
+- `pub__journal`: the journal name (shown first, in capitals).
+- `pub__roles`: what SciBorg did on the paper (e.g. Statistics, Writing, Submission). Hidden until filled in; search for `PENDING`.
+- `pub__status`: use `pub__status--live` (green) for published papers and `pub__status--soon` for online-first or in-press papers.
+- Also add the paper to the "Published work, for search engines" block in the `<head>` of `index.html`, and update the summary line under the heading.
+
+The SAJS paper's DOI isn't active yet, and the South African Orthopaedic Journal paper is in press with no author or link: add these once available.
 
 ## Content still to add
 These sections are built but switched off with a `hidden` attribute until the content exists. Search the HTML for `PENDING`.
