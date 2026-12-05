@@ -245,48 +245,108 @@
     </ul>
 </section>
 
-<section id="work" class="section">
+<section id="work" class="section section--pubs">
     <div class="wrap stack-lg">
         <div class="heading reveal">
             <h2 class="h2">Published Work</h2>
             <p class="tagline">The proof is in the <span class="hl">publishing.</span></p>
-            <p class="lede lede--lg">Four peer-reviewed papers accepted in 2026, in <i>BMC Gastroenterology</i> and three South African journals.</p>
         </div>
-        <!-- To add an article, copy one <article> block (newest first). For in-press items, leave out the link and add the DOI and authors once published. -->
-        <div class="card-row card-row--pubs">
-            <article class="card pub lift reveal">
-                <div class="pub__journal">Journal of the Colleges of Medicine of South Africa</div>
-                <h3 class="card__title">Clinical and demographic profile of patients with keratoconus in the Eastern Cape, South Africa</h3>
-                <div class="card__authors">Dave &amp; Louw</div>
-                <!-- PENDING: our role on this paper. Fill in, then delete "hidden". -->
-                <ul class="pub__roles" aria-label="Our role" hidden><li>[Role]</li><li>[Role]</li></ul>
-                <div class="pub__foot"><span class="pub__status pub__status--live">Published 2026</span><a class="card__link" href="https://doi.org/10.4102/jcmsa.v4i1.364" target="_blank" rel="noopener noreferrer">Read the article <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
-            </article>
-            <article class="card pub lift reveal">
-                <div class="pub__journal">BMC Gastroenterology</div>
-                <h3 class="card__title">Perforated peptic ulcer disease in a resource-limited setting: a retrospective analysis of a South African cohort</h3>
-                <div class="card__authors">Willemse et al.</div>
-                <!-- PENDING: our role on this paper. Fill in, then delete "hidden". -->
-                <ul class="pub__roles" aria-label="Our role" hidden><li>[Role]</li><li>[Role]</li></ul>
-                <div class="pub__foot"><span class="pub__status pub__status--live">Published 2026</span><a class="card__link" href="https://doi.org/10.1186/s12876-026-04609-8" target="_blank" rel="noopener noreferrer">Read the article <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
-            </article>
-            <article class="card pub lift reveal">
-                <div class="pub__journal">South African Journal of Surgery</div>
-                <h3 class="card__title">The hidden burden of survival: mental health, quality of life, and functional outcomes after surgical and trauma-related critical illness</h3>
-                <div class="card__authors">van Niekerk et al.</div>
-                <!-- PENDING: our role on this paper. Fill in, then delete "hidden". -->
-                <ul class="pub__roles" aria-label="Our role" hidden><li>[Role]</li><li>[Role]</li></ul>
-                <div class="pub__foot"><span class="pub__status pub__status--soon">Online first 2026</span>
-                <!-- PENDING: DOI 10.36303/SAJS.04683 is not active yet. Swap the "Link coming soon" line for a "Read the article" link once https://doi.org/10.36303/SAJS.04683 works. --><span class="card__status">Link coming soon</span></div>
-            </article>
-            <article class="card pub lift reveal">
-                <div class="pub__journal">South African Orthopaedic Journal</div>
-                <h3 class="card__title">Perioperative body mass index in elective total knee arthroplasty: a retrospective audit at a South African tertiary academic hospital</h3>
-                <!-- PENDING: our role on this paper. Fill in, then delete "hidden". -->
-                <ul class="pub__roles" aria-label="Our role" hidden><li>[Role]</li><li>[Role]</li></ul>
-                <div class="pub__foot"><span class="pub__status pub__status--soon">In press</span><span class="card__status">Accepted for publication</span></div>
-            </article>
-        </div>
+        <dl class="pubstats reveal">
+            <div><dt>Peer-reviewed papers accepted in 2026</dt><dd data-count="4">4</dd></div>
+            <div><dt>Journals</dt><dd data-count="4">4</dd></div>
+            <div><dt>International journal: <i>BMC Gastroenterology</i></dt><dd data-count="1">1</dd></div>
+        </dl>
+        <!-- Each paper is a <li class="paper">. To add one, copy a block (newest first), change --i to its position (0, 1, 2…),
+             and set the stamp: stamp--live (Published), stamp--online (Online first) or stamp--press (In press).
+             In the journey list, mark finished steps with class="done". -->
+        <p class="shelf-hint" aria-hidden="true">Swipe for more · tap a paper to flip it</p>
+        <ul class="shelf" role="list">
+            <li class="paper" style="--i:0">
+                <div class="paper__inner">
+                    <div class="paper__face paper__front">
+                        <div class="paper__mast"><span class="paper__journal">Journal of the Colleges of Medicine of South Africa</span><span class="paper__kind">Original research · 2026</span></div>
+                        <h3 class="paper__title">Clinical and demographic profile of patients with keratoconus in the Eastern Cape, South Africa</h3>
+                        <p class="paper__authors">Dave &amp; Louw</p>
+                        <div class="paper__lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        <div class="paper__foot"><span>doi.org/10.4102/jcmsa.v4i1.364</span><span class="paper__hint"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg> Flip</span></div>
+                        <span class="stamp stamp--live" aria-hidden="true">Published</span>
+                        <button class="paper__flip" type="button" aria-expanded="false"><span class="visually-hidden">Show details: Clinical and demographic profile of patients with keratoconus in the Eastern Cape, South Africa</span></button>
+                    </div>
+                    <div class="paper__face paper__back">
+                        <p class="paper__back-journal">Journal of the Colleges of Medicine of South Africa</p>
+                        <p class="paper__back-status">Published</p>
+                        <ol class="journey" aria-label="Publication progress"><li class="done">Accepted</li><li class="done">Online</li><li class="done">Published</li></ol>
+                        <!-- PENDING: our role on this paper. Fill in, then delete "hidden". -->
+                        <div class="paper__roles" hidden><p class="paper__label">Our role</p><ul><li>[Role]</li><li>[Role]</li></ul></div>
+                        <div class="paper__actions"><a class="btn btn--primary btn--sm" href="https://doi.org/10.4102/jcmsa.v4i1.364" target="_blank" rel="noopener noreferrer">Read the article <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><button class="paper__unflip" type="button"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg> Flip back</button></div>
+                    </div>
+                </div>
+            </li>
+            <li class="paper" style="--i:1">
+                <div class="paper__inner">
+                    <div class="paper__face paper__front">
+                        <div class="paper__mast"><span class="paper__journal">BMC Gastroenterology</span><span class="paper__kind">Original research · 2026</span></div>
+                        <h3 class="paper__title">Perforated peptic ulcer disease in a resource-limited setting: a retrospective analysis of a South African cohort</h3>
+                        <p class="paper__authors">Willemse et al.</p>
+                        <div class="paper__lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        <div class="paper__foot"><span>doi.org/10.1186/s12876-026-04609-8</span><span class="paper__hint"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg> Flip</span></div>
+                        <span class="stamp stamp--live" aria-hidden="true">Published</span>
+                        <button class="paper__flip" type="button" aria-expanded="false"><span class="visually-hidden">Show details: Perforated peptic ulcer disease in a resource-limited setting: a retrospective analysis of a South African cohort</span></button>
+                    </div>
+                    <div class="paper__face paper__back">
+                        <p class="paper__back-journal">BMC Gastroenterology</p>
+                        <p class="paper__back-status">Published</p>
+                        <ol class="journey" aria-label="Publication progress"><li class="done">Accepted</li><li class="done">Online</li><li class="done">Published</li></ol>
+                        <!-- PENDING: our role on this paper. Fill in, then delete "hidden". -->
+                        <div class="paper__roles" hidden><p class="paper__label">Our role</p><ul><li>[Role]</li><li>[Role]</li></ul></div>
+                        <div class="paper__actions"><a class="btn btn--primary btn--sm" href="https://doi.org/10.1186/s12876-026-04609-8" target="_blank" rel="noopener noreferrer">Read the article <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><button class="paper__unflip" type="button"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg> Flip back</button></div>
+                    </div>
+                </div>
+            </li>
+            <li class="paper" style="--i:2">
+                <div class="paper__inner">
+                    <div class="paper__face paper__front">
+                        <div class="paper__mast"><span class="paper__journal">South African Journal of Surgery</span><span class="paper__kind">Original research · 2026</span></div>
+                        <h3 class="paper__title">The hidden burden of survival: mental health, quality of life, and functional outcomes after surgical and trauma-related critical illness</h3>
+                        <p class="paper__authors">van Niekerk et al.</p>
+                        <div class="paper__lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        <div class="paper__foot"><span>DOI to follow</span><span class="paper__hint"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg> Flip</span></div>
+                        <span class="stamp stamp--online" aria-hidden="true">Online first</span>
+                        <button class="paper__flip" type="button" aria-expanded="false"><span class="visually-hidden">Show details: The hidden burden of survival: mental health, quality of life, and functional outcomes after surgical and trauma-related critical illness</span></button>
+                    </div>
+                    <div class="paper__face paper__back">
+                        <p class="paper__back-journal">South African Journal of Surgery</p>
+                        <p class="paper__back-status">Online first</p>
+                        <ol class="journey" aria-label="Publication progress"><li class="done">Accepted</li><li class="done">Online</li><li>Published</li></ol>
+                        <!-- PENDING: our role on this paper. Fill in, then delete "hidden". -->
+                        <div class="paper__roles" hidden><p class="paper__label">Our role</p><ul><li>[Role]</li><li>[Role]</li></ul></div>
+                        <!-- PENDING: DOI 10.36303/SAJS.04683 is not active yet. Swap "Link coming soon" for a "Read the article" link once https://doi.org/10.36303/SAJS.04683 works. -->
+                        <div class="paper__actions"><span class="paper__soon">Link coming soon</span><button class="paper__unflip" type="button"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg> Flip back</button></div>
+                    </div>
+                </div>
+            </li>
+            <li class="paper" style="--i:3">
+                <div class="paper__inner">
+                    <div class="paper__face paper__front">
+                        <div class="paper__mast"><span class="paper__journal">South African Orthopaedic Journal</span><span class="paper__kind">Original research · 2026</span></div>
+                        <h3 class="paper__title">Perioperative body mass index in elective total knee arthroplasty: a retrospective audit at a South African tertiary academic hospital</h3>
+                        <p class="paper__authors">Accepted for publication</p>
+                        <div class="paper__lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        <div class="paper__foot"><span>DOI to follow</span><span class="paper__hint"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg> Flip</span></div>
+                        <span class="stamp stamp--press" aria-hidden="true">In press</span>
+                        <button class="paper__flip" type="button" aria-expanded="false"><span class="visually-hidden">Show details: Perioperative body mass index in elective total knee arthroplasty: a retrospective audit at a South African tertiary academic hospital</span></button>
+                    </div>
+                    <div class="paper__face paper__back">
+                        <p class="paper__back-journal">South African Orthopaedic Journal</p>
+                        <p class="paper__back-status">In press</p>
+                        <ol class="journey" aria-label="Publication progress"><li class="done">Accepted</li><li>Online</li><li>Published</li></ol>
+                        <!-- PENDING: our role on this paper. Fill in, then delete "hidden". -->
+                        <div class="paper__roles" hidden><p class="paper__label">Our role</p><ul><li>[Role]</li><li>[Role]</li></ul></div>
+                        <div class="paper__actions"><span class="paper__soon">Link once published</span><button class="paper__unflip" type="button"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg> Flip back</button></div>
+                    </div>
+                </div>
+            </li>
+        </ul>
     </div>
 </section>
 

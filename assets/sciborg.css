@@ -657,3 +657,151 @@ a.card:hover { color: var(--text); }
 .pub__status { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
 .pub__status--live { color: #2E8B57; }
 @media (prefers-color-scheme: dark) { .pub__status--live { color: #6FCF97; } }
+
+/* ---------- Published Work: interactive journal pages ----------
+   Each paper is a physical-looking page. It deals in on scroll, gets a stamp,
+   tilts with the pointer (desktop) and flips over on click or tap. */
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.section--pubs { overflow: hidden; }
+
+.pubstats { display: flex; flex-wrap: wrap; gap: 16px 48px; margin: -20px 0 0; }
+.pubstats div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 2px; max-width: 220px; }
+.pubstats dd { margin: 0; font-size: clamp(44px, 5vw, 64px); font-weight: 700; line-height: 1; color: var(--hl); font-variant-numeric: tabular-nums; }
+.pubstats dt { font-size: 14px; color: var(--muted); line-height: 1.4; }
+
+.shelf-hint { display: none; margin: -28px 0 0; font-size: 14px; color: var(--muted); }
+.shelf {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px;
+}
+
+.paper { position: relative; aspect-ratio: 5 / 7; perspective: 1400px; isolation: isolate; }
+/* Sheets peeking out underneath, so each paper looks like a small stack */
+.paper::before, .paper::after {
+  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: 6px;
+  background: #EFEADF; box-shadow: 0 2px 6px rgba(9, 18, 32, .18);
+}
+.paper::before { transform: translate(6px, 7px) rotate(1.6deg); }
+.paper::after  { transform: translate(-4px, 4px) rotate(-1.2deg); background: #F5F1E7; }
+
+.paper__inner {
+  position: absolute; inset: 0; transform-style: preserve-3d;
+  transform: translateY(var(--lift, 0px)) rotateX(var(--rx, 0deg)) rotateY(calc(var(--ry, 0deg) + var(--flip, 0deg)));
+  transition: transform .75s cubic-bezier(.2, .75, .2, 1);
+}
+.paper.is-tilting .paper__inner { transition: transform .12s ease-out; }
+.paper.is-flipped { --flip: 180deg; }
+@media (hover: hover) and (pointer: fine) { .paper:hover { --lift: -8px; } }
+
+.paper__face {
+  position: absolute; inset: 0; border-radius: 6px; overflow: hidden;
+  -webkit-backface-visibility: hidden; backface-visibility: hidden;
+}
+.paper__front {
+  display: flex; flex-direction: column; gap: 10px; padding: 22px 22px 16px;
+  color: #1B2638;
+  background:
+    radial-gradient(120% 80% at 0% 0%, rgba(255, 255, 255, .9), transparent 60%),
+    linear-gradient(180deg, #FFFDF7, #F8F4EA);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .8) inset, 0 18px 40px rgba(9, 18, 32, .28), 0 3px 8px rgba(9, 18, 32, .18);
+}
+/* Light glare that follows the pointer */
+.paper__front::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 0%), rgba(255, 255, 255, .55), transparent 55%);
+  opacity: var(--glare, 0); transition: opacity .3s ease;
+}
+.paper__mast { display: flex; flex-direction: column; gap: 4px; padding-bottom: 10px; border-bottom: 2px solid #1B2638; }
+.paper__journal { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; line-height: 1.35; }
+.paper__kind { font-size: 11px; color: #6B7686; }
+.paper__title {
+  margin: 4px 0 0; font-family: Georgia, 'Times New Roman', serif; font-weight: 700;
+  font-size: clamp(16px, 1.45vw, 19px); line-height: 1.28; color: #111A2A;
+}
+.paper__authors { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 13px; color: #4A5568; }
+.paper__lines { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 7px; padding-top: 6px; }
+.paper__lines i { display: block; height: 5px; flex-shrink: 0; border-radius: 3px; background: #E3DED2; }
+.paper__lines i:nth-child(3n) { width: 86%; }
+.paper__lines i:nth-child(5n) { width: 64%; }
+.paper__foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 8px; border-top: 1px solid #E3DED2; font-size: 10.5px; color: #6B7686; }
+.paper__hint { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; color: #1B2638; white-space: nowrap; }
+
+/* Rubber stamp */
+.stamp {
+  position: absolute; right: 16px; bottom: 54px; z-index: 1;
+  padding: 6px 12px; border: 3px solid currentColor; border-radius: 6px;
+  font-size: 15px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  transform: rotate(-11deg); mix-blend-mode: multiply; opacity: .85;
+  -webkit-mask-image: repeating-radial-gradient(circle at 30% 40%, #000 0 2px, rgba(0, 0, 0, .78) 2px 3px);
+          mask-image: repeating-radial-gradient(circle at 30% 40%, #000 0 2px, rgba(0, 0, 0, .78) 2px 3px);
+}
+.stamp--live { color: #1E7A4C; }
+.stamp--online { color: #1F5FA8; }
+.stamp--press { color: #C2410C; }
+
+/* The whole front is one big button that flips the page */
+.paper__flip { position: absolute; inset: 0; z-index: 2; width: 100%; border: 0; padding: 0; background: transparent; cursor: pointer; border-radius: 6px; }
+.paper__flip:focus-visible { outline: 3px solid var(--sb-orange); outline-offset: 4px; }
+
+.paper__back {
+  transform: rotateY(180deg);
+  display: flex; flex-direction: column; gap: 14px; padding: 26px 24px 22px;
+  background: linear-gradient(160deg, #1C2F4C, #0E1A2C); color: var(--sb-white);
+  box-shadow: 0 18px 40px rgba(9, 18, 32, .35);
+}
+.paper__back-journal { margin: 0; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--sb-orange-light); line-height: 1.4; }
+.paper__back-status { margin: 0; font-size: 26px; font-weight: 700; line-height: 1.1; }
+.paper__label { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--sb-mist); }
+.paper__roles ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.paper__roles li { font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, .1); }
+.paper__actions { margin-top: auto; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.paper__soon { font-size: 15px; font-weight: 700; color: var(--sb-mist); }
+.paper__unflip { display: inline-flex; align-items: center; gap: 6px; border: 0; padding: 4px 0; background: none; color: var(--sb-mist); font: inherit; font-size: 14px; cursor: pointer; }
+.paper__unflip:hover { color: var(--sb-white); }
+
+/* Publication journey: Accepted → Online → Published */
+.journey { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 0; }
+.journey li { position: relative; padding: 0 0 16px 28px; font-size: 15px; color: rgba(255, 255, 255, .45); }
+.journey li::before { content: ''; position: absolute; left: 0; top: 3px; width: 16px; height: 16px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .3); box-sizing: border-box; }
+.journey li:not(:last-child)::after { content: ''; position: absolute; left: 7px; top: 21px; bottom: 2px; width: 2px; background: rgba(255, 255, 255, .2); }
+.journey li.done { color: var(--sb-white); font-weight: 500; }
+.journey li.done::before { background: var(--sb-orange); border-color: var(--sb-orange); }
+.journey li.done:not(:last-child)::after { background: var(--sb-orange); }
+
+/* Scroll: pages deal out of a stack, then the stamps land */
+.js .shelf.will-deal .paper { opacity: 0; transform: translate(calc((1.5 - var(--i)) * 105%), 60px) rotate(calc((var(--i) - 1.5) * -7deg)); }
+.js .shelf.will-deal .stamp { opacity: 0; transform: rotate(-11deg) scale(2.4); }
+.js .shelf.is-dealt .paper {
+  opacity: 1; transform: none;
+  transition: transform .9s cubic-bezier(.18, .85, .25, 1) calc(var(--i) * 110ms), opacity .35s ease calc(var(--i) * 110ms);
+}
+.js .shelf.is-dealt .stamp { animation: sb-stamp .32s cubic-bezier(.3, 1.6, .5, 1) forwards; animation-delay: calc(.75s + var(--i) * 160ms); }
+@keyframes sb-stamp { to { opacity: .85; transform: rotate(-11deg) scale(1); } }
+
+/* Tablet and phone: a swipeable row of pages */
+@media (max-width: 1000px) {
+  .shelf-hint { display: block; }
+  .shelf {
+    display: flex; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+    gap: 18px; margin: 0 calc(var(--sb-gutter) * -1); padding: 6px var(--sb-gutter) 28px;
+    scrollbar-width: none;
+  }
+  .shelf::-webkit-scrollbar { display: none; }
+  .paper { flex: 0 0 min(76vw, 300px); scroll-snap-align: center; }
+  .js .shelf.will-deal .paper { transform: translateX(40px); }
+}
+
+/* Visitors who prefer less motion: no dealing, tilting or spinning */
+@media (prefers-reduced-motion: reduce) {
+  .js .shelf.will-deal .paper, .js .shelf.will-deal .stamp { opacity: 1; transform: none; }
+  .js .shelf.will-deal .stamp { transform: rotate(-11deg); opacity: .85; }
+  .paper__inner { transition: none; }
+}
+
+/* Without JavaScript: show both sides of each page, one under the other */
+.no-js .paper { aspect-ratio: auto; perspective: none; }
+.no-js .paper::before, .no-js .paper::after, .no-js .paper__flip, .no-js .paper__hint, .no-js .paper__unflip { display: none; }
+.no-js .paper__inner { position: static; transform: none; }
+.no-js .paper__face { position: relative; min-height: 0; }
+.no-js .paper__back { transform: none; }
+.no-js .paper__lines { display: none; }
