@@ -65,41 +65,9 @@
 }
 
 /* ---- 2. Theme tokens: dark ----
-   Used when the visitor picks dark with the toggle (data-theme="dark"), or when
-   their device is set to dark and they haven't picked light. Keep both blocks the same. */
-:root[data-theme="dark"] {
-    color-scheme: dark;
-    --bg: #0E1A2C;
-    --bg-industry: #0E1A2C;
-    --surface: #132239;
-    --card: #1C2F4C;
-    --text: #CDD5E0;
-    --heading: #FFFFFF;
-    --ink: #E8ECF2;
-    --muted: #9EAABA;
-    --line: #2A3D5C;
-    --hl: var(--sb-orange);
-    --hl-small: var(--sb-orange-light);
-    --soft: #1C2F4C;
-    --soft-line: #2E4466;
-    --tag-a-bg: rgba(255, 158, 61, .16);  --tag-a-text: var(--sb-orange-light);
-    --tag-b-bg: #2A3D5C;                  --tag-b-text: #E8ECF2;
-    --band: #182B47;
-    --band-card: #22395C;
-    --deep: #08111E;
-    --header: #0E1A2C;
-    --header-industry: #0E1A2C;
-    --built-for: #132239;
-    --header-line: #22344F;
-    --nav-text: #FFFFFF;
-    --nav-hover: var(--sb-orange-light);
-    --btn-dark-bg: var(--sb-white);  --btn-dark-text: var(--sb-navy);  --btn-dark-hover: var(--sb-peach);
-    --link: #E8ECF2;  --link-hover: var(--sb-orange-light);
-    --shadow: 0 12px 34px rgba(0, 0, 0, .35);
-    --shadow-lift: 0 22px 44px rgba(0, 0, 0, .45);
-}
+   Used automatically when the visitor's device or browser is set to dark mode. */
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+  :root {
       color-scheme: dark;
       --bg: #0E1A2C;
       --bg-industry: #0E1A2C;
@@ -122,7 +90,6 @@
       --header: #0E1A2C;
       --header-industry: #0E1A2C;
       --built-for: #132239;
-    --built-for: #132239;
       --header-line: #22344F;
       --nav-text: #FFFFFF;
       --nav-hover: var(--sb-orange-light);
@@ -211,27 +178,14 @@ h1, h2, h3 { font-weight: 700; }
 }
 .brand { display: flex; align-items: center; flex-shrink: 0; }
 .brand img { display: block; height: 48px; width: auto; }
-/* Logo swap: navy artwork on light, white artwork on dark (works with the toggle too) */
+/* Logo swap: navy artwork on light, white artwork on dark */
 .logo-dark { display: none !important; }
-:root[data-theme="dark"] .logo-light { display: none !important; }
-:root[data-theme="dark"] .logo-dark { display: block !important; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .logo-light { display: none !important; }
-  :root:not([data-theme="light"]) .logo-dark { display: block !important; }
+  :root .logo-light { display: none !important; }
+  :root .logo-dark { display: block !important; }
 }
 
 .header-actions { display: flex; align-items: center; gap: 10px; }
-.theme-toggle {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 44px; height: 44px; border-radius: 999px; flex-shrink: 0;
-  border: 1.5px solid var(--header-line); background: transparent; color: var(--nav-text); cursor: pointer;
-}
-.theme-toggle:hover { border-color: var(--nav-text); }
-.theme-toggle svg { width: 20px; height: 20px; }
-.theme-toggle .icon-sun { display: none; }
-.theme-toggle[aria-pressed="true"] .icon-sun { display: block; }
-.theme-toggle[aria-pressed="true"] .icon-moon { display: none; }
-.no-js .theme-toggle { display: none; }
 
 .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px; margin-left: auto; }
 .nav a:not(.btn) { color: var(--nav-text); text-decoration: none; padding: 6px 0; }
