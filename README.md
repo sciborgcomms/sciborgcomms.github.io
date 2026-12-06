@@ -16,6 +16,21 @@ The SciBorg Communications website (sciborgcommunications.com), served by GitHub
 - `robots.txt` lets all search engines and AI assistants read the whole site and points them to the sitemap.
 - Google Search Console is verified for the whole domain with a DNS TXT record (`google-site-verification=…`) in Squarespace. Don't delete that record.
 
+## Email footer banners
+Gmail footers (Google Workspace Admin console → Gmail → Compliance → Append footer) load these images from fixed addresses on this site. To change a banner, replace the file and keep its name; the footer setting never needs editing.
+
+| Address | What it is |
+|---|---|
+| `https://sciborgcommunications.com/assets/email/footer-banner.png` | Main banner (1200 × 300; display at 600 × 150). Currently: "Our website has a new look" + Meducation "coming soon". |
+| `…/assets/email/footer-banner-left.png`, `…/footer-banner-right.png` | The same banner as two halves, so each side can link to its own site. |
+| `…/assets/email/seasonal-banner.png` | Seasonal banner (1584 × 396; display at 600 × 150). Currently: season's greetings and holiday closing dates. |
+| `…-600.png` versions | Exact 600 × 150 copies, for tools that can't set a display size. |
+
+- **Keep the history:** before replacing a banner, save a copy in `assets/email/archive/` named `YYYY-MM Description.png`. WhatsApp and social images go in `assets/social/archive/`.
+- **Sources:** `assets/email/source/` and `assets/social/source/` hold the editable HTML. Open one in a browser at the image's size and screenshot it.
+- Gmail keeps its own copy of images for a while, so a replaced banner can take a day or so to show in new emails. Emails already sent may keep the old image.
+- The older referral banners (`Referral Program Email Banner - … .jpg`) stay in the root until the Workspace footer points at `assets/email/`; then move them into `assets/email/archive/`.
+
 ## Link previews (WhatsApp, LinkedIn, Facebook)
 - The image shown when someone shares the site is `assets/social/link-preview-2026-12.png` (1200 × 630), set in each page's `og:image` and `twitter:image` tags. Its source is `assets/social/source/link-preview.html`: open it in a browser at 1200 × 630 and screenshot it to make a new version.
 - Apps keep old previews for weeks. When you change the image, **save it under a new file name** and update the tags, then ask Facebook's Sharing Debugger and LinkedIn's Post Inspector to fetch the page again.
