@@ -35,7 +35,7 @@ When you replace a banner, regenerate its small copies too.
 - Keep the older referral banners (`Referral Program Email Banner - … .jpg`) in the root. Past emails load them from those addresses, and moving them would break the images in those emails.
 
 ## Email signatures
-- `assets/email/signature-badge.png` is the badge image every Gmail signature loads. Keep the name; replacing the file updates everyone's signature.
+- `assets/email/signature-badge.png` is the badge image every Gmail signature loads. Gmail keeps its own copy when a signature is saved, so after replacing this file everyone needs to re-run the signature link to pick up the new image.
 - `assets/email/source/SignatureTemplate.html` is the signature design, with `{{fullName}}`, `{{jobTitle}}`, `{{email}}`, `{{mobilePhone}}` and `{{cleanPhone}}` placeholders. It's applied by a Google Apps Script web app each person opens once; the script (with the team's names and titles) is kept outside this repo.
 
 ## Link previews (WhatsApp, LinkedIn, Facebook)
