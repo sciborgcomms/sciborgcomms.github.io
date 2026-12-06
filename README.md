@@ -51,6 +51,7 @@ When you replace a banner, regenerate its small copies too.
   - `sciborg-logo.svg`: navy artwork, used in the header in light mode.
   - `sciborg-logo-white.svg`: white artwork, used in the header in dark mode and always in the (navy) footer.
   - Replace those two files to update the logo everywhere. The `-original` files are the uncropped exports.
+  - The navy badge (in `sciborg-logo.svg` and `assets/icons/favicon.svg`) is drawn as a true circle with the brain scaled to 0.9 for padding (the `<circle>` and `scale(0.9)` near the end of each file). The PNG icons, `assets/email/signature-badge.png` and `assets/social/profile-picture-800.png` (for social media profile pictures) are exported from `favicon.svg`; re-export them if the badge changes.
 
 ## Homepage
 Order: hero → Industry card with a slim Postgraduate Research Support link → trust strip → Published Work → (hidden) Trusted by → About → Meducation → Get in Touch.
