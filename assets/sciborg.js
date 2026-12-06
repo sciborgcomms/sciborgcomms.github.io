@@ -123,3 +123,28 @@
     });
   });
 })();
+
+/* Homepage hero: cycle through the audiences every few seconds. Skipped for reduced motion; pauses when the tab is hidden. */
+(function () {
+  var rot = document.querySelector('.rotator');
+  if (!rot || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var items = rot.querySelectorAll('.rotator__item');
+  if (items.length < 2) return;
+  var i = 0, timer = null;
+  function step() {
+    var cur = items[i];
+    cur.classList.remove('is-on');
+    cur.classList.add('is-off');
+    i = (i + 1) % items.length;
+    var next = items[i];
+    next.style.transition = 'none';
+    next.classList.remove('is-off');
+    void next.offsetWidth;
+    next.style.transition = '';
+    next.classList.add('is-on');
+  }
+  function start() { if (!timer) timer = setInterval(step, 2600); }
+  function stop() { clearInterval(timer); timer = null; }
+  document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
+  start();
+})();
