@@ -16,6 +16,11 @@ The SciBorg Communications website (sciborgcommunications.com), served by GitHub
 - `robots.txt` lets all search engines and AI assistants read the whole site and points them to the sitemap.
 - Google Search Console is verified for the whole domain with a DNS TXT record (`google-site-verification=…`) in Squarespace. Don't delete that record.
 
+## Link previews (WhatsApp, LinkedIn, Facebook)
+- The image shown when someone shares the site is `assets/social/link-preview-2026-12.png` (1200 × 630), set in each page's `og:image` and `twitter:image` tags. Its source is `assets/social/source/link-preview.html`: open it in a browser at 1200 × 630 and screenshot it to make a new version.
+- Apps keep old previews for weeks. When you change the image, **save it under a new file name** and update the tags, then ask Facebook's Sharing Debugger and LinkedIn's Post Inspector to fetch the page again.
+- The old `sciborg-social-preview.png` in the root is no longer used by the pages; it can go in the post-launch cleanup.
+
 ## Styles, logo and dark mode
 - Every page loads `assets/sciborg.css?v=…` and `assets/sciborg.js?v=…`. **When you change either file, change the `?v=` date on all pages** (search and replace), so visitors' browsers fetch the new copy instead of reusing an old saved one.
 - All colours and fonts are CSS variables at the top of `assets/sciborg.css`. The light theme follows the original design plan; the dark theme uses the navy palette.
