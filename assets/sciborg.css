@@ -431,9 +431,17 @@ a.card:hover { color: var(--text); }
 .site-footer__col { display: flex; flex-direction: column; gap: 8px; }
 .site-footer__head { color: var(--sb-white); font-weight: 500; }
 /* Meducation link shown as its wordmark (Instrument Sans, mint full stop) so it stands out from the text links */
-.site-footer a.site-footer__medu { font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 24px; font-weight: 600; line-height: 1; letter-spacing: -0.05em; color: var(--sb-white); text-decoration: none; }
-.site-footer a.site-footer__medu:hover { color: #38DAA8; }
-.site-footer__medu .medu__dot { color: #38DAA8; }
+.site-footer__medu-mark { font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 24px; font-weight: 600; line-height: 1; letter-spacing: -0.05em; color: var(--sb-white); }
+.site-footer__medu-mark .medu__dot { color: #38DAA8; }
+.site-footer a.site-footer__medu { text-decoration: none; }
+.site-footer a.site-footer__medu:hover .site-footer__medu-mark { color: #38DAA8; }
+.site-footer__medu-text { display: none; }
+/* On phones the footer stacks into narrow columns, so fall back to the plain text link */
+@media (max-width: 720px) {
+  .site-footer__medu-mark { display: none; }
+  .site-footer__medu-text { display: inline; }
+  .site-footer a.site-footer__medu { text-decoration: underline; }
+}
 .site-footer__bottom { border-top: 1px solid #22344F; margin-top: 36px; padding-top: 20px; font-size: 13px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
 
 /* ---------- Postgraduate page ---------- */
