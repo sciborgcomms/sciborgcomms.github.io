@@ -17,6 +17,7 @@ The SciBorg Communications website (sciborgcommunications.com), served by GitHub
 - Google Search Console is verified for the whole domain with a DNS TXT record (`google-site-verification=…`) in Squarespace. Don't delete that record.
 
 ## Styles, logo and dark mode
+- Every page loads `assets/sciborg.css?v=…` and `assets/sciborg.js?v=…`. **When you change either file, change the `?v=` date on all pages** (search and replace), so visitors' browsers fetch the new copy instead of reusing an old saved one.
 - All colours and fonts are CSS variables at the top of `assets/sciborg.css`. The light theme follows the original design plan; the dark theme uses the navy palette.
 - Dark mode switches on automatically when the visitor's device or browser is set to dark. There's no toggle button. The dark colours are in one block in `assets/sciborg.css`, inside `@media (prefers-color-scheme: dark)`.
 - Logos (in `assets/logo/`):
