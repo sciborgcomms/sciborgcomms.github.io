@@ -32,7 +32,7 @@ When you replace a banner, regenerate its small copies too.
 - **Keep the history:** before replacing a banner, save a copy in `assets/email/archive/` named `YYYY-MM Description.png`. WhatsApp and social images go in `assets/social/archive/`.
 - **Sources:** `assets/email/source/` and `assets/social/source/` hold the editable HTML. Open one in a browser at the image's size and screenshot it.
 - Gmail keeps its own copy of images for a while, so a replaced banner can take a day or so to show in new emails. Emails already sent may keep the old image.
-- The older referral banners (`Referral Program Email Banner - … .jpg`) stay in the root until the Workspace footer points at `assets/email/`; then move them into `assets/email/archive/`.
+- Keep the older referral banners (`Referral Program Email Banner - … .jpg`) in the root. Past emails load them from those addresses, and moving them would break the images in those emails.
 
 ## Link previews (WhatsApp, LinkedIn, Facebook)
 - The image shown when someone shares the site is `assets/social/link-preview-2026-12.png` (1200 × 630), set in each page's `og:image` and `twitter:image` tags. Its source is `assets/social/source/link-preview.html`: open it in a browser at 1200 × 630 and screenshot it to make a new version.
