@@ -34,6 +34,10 @@ When you replace a banner, regenerate its small copies too.
 - Gmail keeps its own copy of images for a while, so a replaced banner can take a day or so to show in new emails. Emails already sent may keep the old image.
 - Keep the older referral banners (`Referral Program Email Banner - … .jpg`) in the root. Past emails load them from those addresses, and moving them would break the images in those emails.
 
+## Email signatures
+- `assets/email/signature-badge.png` is the badge image every Gmail signature loads. Keep the name; replacing the file updates everyone's signature.
+- `assets/email/source/SignatureTemplate.html` is the signature design, with `{{fullName}}`, `{{jobTitle}}`, `{{email}}`, `{{mobilePhone}}` and `{{cleanPhone}}` placeholders. It's applied by a Google Apps Script web app each person opens once; the script (with the team's names and titles) is kept outside this repo.
+
 ## Link previews (WhatsApp, LinkedIn, Facebook)
 - The image shown when someone shares the site is `assets/social/link-preview-2026-12.png` (1200 × 630), set in each page's `og:image` and `twitter:image` tags. Its source is `assets/social/source/link-preview.html`: open it in a browser at 1200 × 630 and screenshot it to make a new version.
 - Apps keep old previews for weeks. When you change the image, **save it under a new file name** and update the tags, then ask Facebook's Sharing Debugger and LinkedIn's Post Inspector to fetch the page again.
