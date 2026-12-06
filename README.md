@@ -49,9 +49,10 @@ When you replace a banner, regenerate its small copies too.
 - Dark mode switches on automatically when the visitor's device or browser is set to dark. There's no toggle button. The dark colours are in one block in `assets/sciborg.css`, inside `@media (prefers-color-scheme: dark)`.
 - Logos (in `assets/logo/`):
   - `sciborg-logo.svg`: navy artwork, used in the header in light mode.
-  - `sciborg-logo-white.svg`: white artwork, used in the header in dark mode and always in the (navy) footer.
+  - `sciborg-logo-white.svg`: white artwork, used in the header in dark mode and always in the (navy) footer. It has **no navy circle** behind the brain, so the brain sits straight on the page background.
+  - `sciborg-logo-white-circle.svg`: the same white logo with the navy circle behind the brain (not used on the site; kept in case it's needed).
   - Replace those two files to update the logo everywhere. The `-original` files are the uncropped exports.
-  - The navy badge (in `sciborg-logo.svg`, `sciborg-logo-white.svg` and `assets/icons/favicon.svg`) is drawn as a true circle, with the brain optically centred and scaled to 0.88 for even padding (the `<circle>` and `scale(0.88)` near the end of each file). In the white logo the navy circle is still there; it shows faintly on the darker header and footer, and disappears on #132239 backgrounds. The PNG icons, `assets/email/signature-badge.png` and `assets/social/profile-picture-800.png` (for social media profile pictures) are exported from `favicon.svg`; re-export them if the badge changes.
+  - The navy badge (in `sciborg-logo.svg`, `sciborg-logo-white.svg` and `assets/icons/favicon.svg`) is drawn as a true circle, with the brain optically centred and scaled to 0.88 for even padding (the `<circle>` and `scale(0.88)` near the end of each file). The white logo (`sciborg-logo-white.svg`) has no circle; `sciborg-logo-white-circle.svg` keeps it. The PNG icons, `assets/email/signature-badge.png` and `assets/social/profile-picture-800.png` (for social media profile pictures) are exported from `favicon.svg`; re-export them if the badge changes.
 
 ## Homepage
 Order: hero → Industry card with a slim Postgraduate Research Support link → trust strip → Published Work → (hidden) Trusted by → About → Meducation → Get in Touch.
