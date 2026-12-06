@@ -833,6 +833,11 @@ a.card:hover { color: var(--text); }
   box-shadow: 0 24px 48px rgba(0, 0, 0, .35); transform: translateY(12px);
   -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent);
 }
+.medu__stack { display: grid; }
+.medu__sheet { grid-area: 1 / 1; opacity: 0; transform: translateY(28px) rotate(1.5deg); transition: opacity .6s ease, transform .9s cubic-bezier(.18, .85, .25, 1); }
+.medu__sheet.is-on { opacity: 1; transform: none; }
+.medu__sheet.is-off { transform: translateY(-10px) rotate(-1.5deg); }
+@media (prefers-reduced-motion: reduce) { .medu__sheet { transition: none; } }
 @media (max-width: 900px) {
   .medu { grid-template-columns: 1fr; gap: 8px; padding: 40px 28px 0; }
   .medu__copy { padding-bottom: 24px; }

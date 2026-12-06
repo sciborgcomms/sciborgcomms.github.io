@@ -227,7 +227,7 @@
     </svg>
     <div class="hero__inner hero__inner--center">
         <h1 class="hero__title hero__title--tagline sb-hero-in">Abstract ideas.<br><span class="hl">Concrete results.</span></h1>
-        <p class="hero__sub sb-hero-in sb-delay-2">Medical and scientific communications for <span class="visually-hidden">pharma teams, medtech companies, clinical research organisations, research institutes, NGOs, registrars and MMed, MSc and PhD candidates.</span><!-- The rotating audiences: keep this list and the hidden sentence above in step. --><span class="rotator" aria-hidden="true"><span class="rotator__item is-on">pharma teams</span><span class="rotator__item">medtech companies</span><span class="rotator__item">clinical research organisations</span><span class="rotator__item">research institutes</span><span class="rotator__item">NGOs</span><span class="rotator__item">registrars</span><span class="rotator__item">MMed, MSc &amp; PhD candidates</span></span><span class="rotator-static" aria-hidden="true">pharma, medtech and research teams</span></p>
+        <p class="hero__sub sb-hero-in sb-delay-2">Medical and scientific communications for <span class="visually-hidden">pharma teams, medtech companies, clinical research organisations, research institutes, NGOs, registrars and MMed, MSc and PhD candidates.</span><!-- The rotating audiences: keep this list and the hidden sentence above in step. --><span class="rotator" aria-hidden="true" data-cycle="2600"><span class="rotator__item is-on">pharma teams</span><span class="rotator__item">medtech companies</span><span class="rotator__item">clinical research organisations</span><span class="rotator__item">research institutes</span><span class="rotator__item">NGOs</span><span class="rotator__item">registrars</span><span class="rotator__item">MMed, MSc &amp; PhD candidates</span></span><span class="rotator-static" aria-hidden="true">pharma, medtech and research teams</span></p>
         <div class="btn-row btn-row--center sb-hero-in sb-delay-3">
             <a class="btn btn--primary" href="industry.html">Explore industry services</a>
             <a class="btn btn--outline-light" href="#contact">Get in touch</a>
@@ -411,16 +411,25 @@
     <div class="wrap">
         <a class="medu lift reveal" href="https://meducation.health/" target="_blank" rel="noopener">
             <div class="medu__copy">
-                <p class="medu__from">Also by SciBorg</p>
+                <p class="medu__from">Also by SciBorg Communications</p>
                 <h2 class="medu__word" id="meducation-title"><span>meducation<span class="medu__dot">.</span></span><span class="medu__beta">Beta</span></h2>
                 <p class="medu__tagline">Every patient deserves a handout written for them<span class="medu__dot">.</span></p>
                 <p class="medu__text">Patient-education software for South African GP practices. Choose the condition and the medicines you've prescribed, and Meducation writes a clinically reviewed handout for that patient, in your practice's branding. No patient details are stored.</p>
                 <span class="medu__link">meducation.health <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </div>
-            <figure class="medu__shot">
-                <picture>
-                    <source srcset="assets/products/meducation/brochure-preview.webp" type="image/webp">
-                    <img src="assets/products/meducation/brochure-preview.png" width="800" height="761" loading="lazy" alt="Part of a sample Meducation handout on kidney stones, from a fictional practice, Kestrel Lane Family Practice">
+            <!-- The same handout in three fictional practices' branding (cleared for web in the Meducation marketing pack). Cycles every few seconds. -->
+            <figure class="medu__shot medu__stack" data-cycle="3200">
+                <picture class="medu__sheet is-on">
+                    <source srcset="assets/products/meducation/handout-kestrel.webp" type="image/webp">
+                    <img src="assets/products/meducation/handout-kestrel.png" width="800" height="761" loading="lazy" alt="Part of a sample Meducation handout on kidney stones, shown in turn in the branding of three fictional practices: Kestrel Lane, Bluegum and Harbourline">
+                </picture>
+                <picture class="medu__sheet">
+                    <source srcset="assets/products/meducation/handout-bluegum.webp" type="image/webp">
+                    <img src="assets/products/meducation/handout-bluegum.png" width="800" height="761" loading="lazy" alt="" aria-hidden="true">
+                </picture>
+                <picture class="medu__sheet">
+                    <source srcset="assets/products/meducation/handout-harbour.webp" type="image/webp">
+                    <img src="assets/products/meducation/handout-harbour.png" width="800" height="761" loading="lazy" alt="" aria-hidden="true">
                 </picture>
             </figure>
         </a>

@@ -124,27 +124,33 @@
   });
 })();
 
-/* Homepage hero: cycle through the audiences every few seconds. Skipped for reduced motion; pauses when the tab is hidden. */
+/* Cycle through a set of items: the hero audiences and the Meducation handouts.
+   Any element with data-cycle="<milliseconds>" shows one child at a time (class is-on).
+   Skipped for reduced motion; pauses while the tab is hidden. */
 (function () {
-  var rot = document.querySelector('.rotator');
-  if (!rot || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var items = rot.querySelectorAll('.rotator__item');
-  if (items.length < 2) return;
-  var i = 0, timer = null;
-  function step() {
-    var cur = items[i];
-    cur.classList.remove('is-on');
-    cur.classList.add('is-off');
-    i = (i + 1) % items.length;
-    var next = items[i];
-    next.style.transition = 'none';
-    next.classList.remove('is-off');
-    void next.offsetWidth;
-    next.style.transition = '';
-    next.classList.add('is-on');
-  }
-  function start() { if (!timer) timer = setInterval(step, 2600); }
-  function stop() { clearInterval(timer); timer = null; }
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var timers = [];
+  Array.prototype.forEach.call(document.querySelectorAll('[data-cycle]'), function (box) {
+    var items = box.children;
+    if (items.length < 2) return;
+    var i = 0;
+    var step = function () {
+      var cur = items[i];
+      cur.classList.remove('is-on');
+      cur.classList.add('is-off');
+      i = (i + 1) % items.length;
+      var next = items[i];
+      next.style.transition = 'none';
+      next.classList.remove('is-off');
+      void next.offsetWidth;
+      next.style.transition = '';
+      next.classList.add('is-on');
+    };
+    timers.push({ step: step, ms: parseInt(box.getAttribute('data-cycle'), 10) || 3000, id: null });
+  });
+  if (!timers.length) return;
+  var start = function () { timers.forEach(function (t) { if (!t.id) t.id = setInterval(t.step, t.ms); }); };
+  var stop = function () { timers.forEach(function (t) { clearInterval(t.id); t.id = null; }); };
   document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
   start();
 })();
