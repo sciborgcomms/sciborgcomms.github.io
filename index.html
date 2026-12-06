@@ -58,11 +58,13 @@
     {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
+      "@id": "https://sciborgcommunications.com/#organization",
       "name": "SciBorg Communications",
       "legalName": "SciBorg Communications (Pty) Ltd",
       "telephone": "+27638423112",
       "email": "admin@sciborgcommunications.com",
-      "description": "Medical and scientific communications in South Africa: writing, editing, statistics and design support for postgraduate researchers and industry, from protocol to journal publication.",
+      "description": "Medical and scientific communications in South Africa: medical writing, publication support and statistics for pharma, medtech and clinical research teams, plus postgraduate research support for registrars and MMed, MSc and PhD candidates.",
+      "brand": {"@type": "Brand", "name": "Meducation", "url": "https://meducation.health/"},
       "address": {
         "@type": "PostalAddress",
         "addressCountry": "ZA"
@@ -81,6 +83,20 @@
       },
       "slogan": "Abstract ideas. Concrete results.",
       "knowsAbout": ["Medical writing", "Scientific publication support", "Good Publication Practice (GPP)", "Biostatistics", "Congress abstracts and posters", "Plain language summaries", "Postgraduate research support"]
+    }
+    </script>
+    <!-- Meducation, SciBorg's own product, for search engines. Meducation's site names SciBorg the same way. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Meducation",
+      "url": "https://meducation.health/",
+      "description": "Patient-education software for South African GP practices. A GP chooses the condition, the medicines prescribed and general patient details, and Meducation composes a clinically reviewed, practice-branded patient brochure to print or share as a link. No patient details are entered or stored.",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web browser",
+      "creator": {"@id": "https://sciborgcommunications.com/#organization"},
+      "publisher": {"@id": "https://sciborgcommunications.com/#organization"}
     }
     </script>
     <!-- Published work, for search engines. Keep in step with the #work cards below. -->
@@ -389,6 +405,34 @@
     </div>
 </section>
 
+<section id="meducation" class="section section--product" aria-labelledby="meducation-title">
+    <div class="wrap">
+        <div class="product reveal">
+            <div class="product__copy">
+                <p class="product__kicker">Our product · Private beta</p>
+                <h2 class="h2 h2--sm" id="meducation-title">Meducation: a patient brochure in a few clicks</h2>
+                <p class="lede">Software for South African GP practices. Choose the condition, add the medicines you prescribed and tick the patient's details. Meducation writes the brochure for this patient, in your practice's logo and colours, ready to print or share as a link.</p>
+                <ul class="product__points">
+                    <li>Patient or caregiver</li>
+                    <li>Print or digital</li>
+                    <li>No patient details are entered or stored</li>
+                </ul>
+                <p class="product__note">Content is written by clinicians and clinically reviewed before publication. Built in South Africa by SciBorg.</p>
+                <div class="btn-row">
+                    <a class="btn btn--primary" href="https://meducation.health/#waitlist" target="_blank" rel="noopener">Join the waitlist</a>
+                    <a class="more" href="https://meducation.health/" target="_blank" rel="noopener">Visit Meducation <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+            </div>
+            <figure class="product__shot">
+                <picture>
+                    <source srcset="assets/products/meducation/brochure-preview.webp" type="image/webp">
+                    <img src="assets/products/meducation/brochure-preview.png" width="800" height="761" loading="lazy" alt="Part of a sample Meducation brochure on kidney stones, from a fictional practice, Kestrel Lane Family Practice">
+                </picture>
+            </figure>
+        </div>
+    </div>
+</section>
+
 <section id="contact" class="section section--surface section--center section--contact">
     <div class="wrap wrap--narrow heading heading--center reveal">
         <h2 class="h2">Get in Touch</h2>
@@ -414,6 +458,7 @@
             </div>
             <div class="site-footer__cols">
                 <div class="site-footer__col"><span class="site-footer__head">Services</span><a href="industry.html">Industry Publications</a><a href="postgraduate.html">Postgraduate Research Support</a><a href="postgraduate.html#refer">Refer &amp; Earn</a></div>
+                <div class="site-footer__col"><span class="site-footer__head">Products</span><a href="https://meducation.health/" target="_blank" rel="noopener">Meducation ↗</a></div>
                 <div class="site-footer__col"><span class="site-footer__head">Company</span><a href="#about">About</a><a href="postgraduate.html#testimonials">Testimonials</a><a href="https://www.ismpp.org/gpp-2022" target="_blank" rel="noopener noreferrer">GPP guidelines</a></div>
                 <div class="site-footer__col"><span class="site-footer__head">Contact</span><a href="mailto:admin@sciborgcommunications.com">admin@sciborgcommunications.com</a><a href="tel:+27638423112">+27 63 842 3112</a><a href="https://wa.me/27638423112" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
                 <div class="site-footer__col"><span class="site-footer__head">Follow</span><a href="https://linkedin.com/company/sciborg-communications" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/p/SciBorg-Communications-61579367365875/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/sciborgcomms/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
