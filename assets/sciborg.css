@@ -829,3 +829,4 @@ a.card:hover { color: var(--text); }
 }
 .product-mention { max-width: 820px; margin: 0 auto; padding: 8px var(--sb-gutter) 72px; text-align: center; font-size: 15px; color: var(--muted); }
 .product .h2 { font-size: clamp(30px, 3.2vw, 42px); }
+.page-postgraduate .hero__title { font-size: clamp(44px, 5.4vw, 76px); }

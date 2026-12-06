@@ -3,8 +3,8 @@
 The SciBorg Communications website (sciborgcommunications.com), served by GitHub Pages from `main`.
 
 ## Pages
-- `index.html`: homepage
-- `postgraduate.html`: postgraduate (MMed, MSc, PhD) services, How We Work, Refer & Earn
+- `index.html`: homepage, industry first (see "Homepage" below)
+- `postgraduate.html`: **Postgraduate Research Support** (registrars, MMed, MSc, Masters, PhD): services, How We Work, testimonials, Refer & Earn. It's the last item in the top menu; Refer & Earn is only in the footer and on this page. Keep the search terms (postgraduate, registrar, MMed, MSc, Masters, PhD, thesis, dissertation, research protocol, journal publication, South Africa) in its title, description and intro if you rewrite it.
 - `industry.html`: industry publication support
 - `referral.html`, `review.html`: short links that redirect (Refer & Earn section, Quick-Review form)
 - `privacy.html`: POPIA privacy policy, linked from every footer. If you start collecting new kinds of information (e.g. a form or newsletter), update it and its "Last updated" date. Long-form text uses the `.prose` style in `assets/sciborg.css`.
@@ -23,6 +23,13 @@ The SciBorg Communications website (sciborgcommunications.com), served by GitHub
   - `sciborg-logo.svg`: navy artwork, used in the header in light mode.
   - `sciborg-logo-white.svg`: white artwork, used in the header in dark mode and always in the (navy) footer.
   - Replace those two files to update the logo everywhere. The `-original` files are the uncropped exports.
+
+## Homepage
+Order: hero → Industry card with a slim Postgraduate Research Support link → trust strip → Published Work → (hidden) Trusted by → About → Meducation → Get in Touch.
+- **Rotating audiences** in the hero ("Medical and scientific communications for …"): edit the `rotator__item` spans in `index.html`, and keep the visually hidden sentence just before them listing the same audiences (screen readers and search engines read that one). Visitors who turn off animations see the fixed phrase in `rotator-static`. The code is at the end of `assets/sciborg.js`.
+- **Trusted by** strip: hidden. Only add a client's name or logo with their written permission. Instructions are in the `PENDING` comment above it.
+- **Testimonials**: hidden on the homepage until there's an industry quote; the student quotes are on `postgraduate.html`.
+- **Meducation** (our GP patient-education product): wording comes from Meducation's approved marketing pack. The image (`assets/products/meducation/`) is a sample brochure from a fictional practice. "Join the waitlist" links to `https://meducation.health/#waitlist`, so keep that anchor on the Meducation site. Also linked from the footer "Products" column, a line on the postgraduate page, and the structured data in the homepage `<head>`.
 
 ## Published Work
 `index.html#work` shows each paper as a journal page, newest first. Pages deal in on scroll, get a stamp, tilt towards the mouse on desktop, and open the article when clicked. On phones they become a swipeable row. To add a paper, copy one `<li class="paper">` block:
