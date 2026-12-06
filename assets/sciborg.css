@@ -844,3 +844,12 @@ a.card:hover { color: var(--text); }
 }
 .product-mention { max-width: 820px; margin: 0 auto; padding: 8px var(--sb-gutter) 72px; text-align: center; font-size: 15px; color: var(--muted); }
 .page-postgraduate .hero__title { font-size: clamp(44px, 5.4vw, 76px); }
+
+/* Rotating audiences: white text with an orange underline that draws in, so it stands apart from the orange headline. */
+.rotator, .rotator-static { color: #FFFFFF; }
+.rotator__item { position: relative; padding-bottom: 6px; }
+.rotator__item::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 2px;
+  background: var(--sb-orange); transform: scaleX(0); transform-origin: left; transition: transform .7s cubic-bezier(.18, .85, .25, 1) .15s;
+}
+.rotator__item.is-on::after { transform: scaleX(1); }
