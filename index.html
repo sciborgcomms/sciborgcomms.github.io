@@ -50,7 +50,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;family=Instrument+Sans:wght@500;600&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/sciborg.css">
 
     <!-- JSON-LD Structured Data for Local Business -->
@@ -405,31 +405,25 @@
     </div>
 </section>
 
+<!-- Meducation, our own product, shown in its own brand (forest, mint, Instrument Sans), the way multi-product
+     companies present sister products. Wording follows meducation.health. One link: the whole card. -->
 <section id="meducation" class="section section--product" aria-labelledby="meducation-title">
     <div class="wrap">
-        <div class="product reveal">
-            <div class="product__copy">
-                <p class="product__kicker">Our product · Private beta</p>
-                <h2 class="h2 h2--sm" id="meducation-title">Meducation: a patient brochure in a few clicks</h2>
-                <p class="lede">Software for South African GP practices. Choose the condition, add the medicines you prescribed and tick the patient's details. Meducation writes the brochure for this patient, in your practice's logo and colours, ready to print or share as a link.</p>
-                <ul class="product__points">
-                    <li>Patient or caregiver</li>
-                    <li>Print or digital</li>
-                    <li>No patient details are entered or stored</li>
-                </ul>
-                <p class="product__note">Content is written by clinicians and clinically reviewed before publication. Built in South Africa by SciBorg.</p>
-                <div class="btn-row">
-                    <a class="btn btn--primary" href="https://meducation.health/#waitlist" target="_blank" rel="noopener">Join the waitlist</a>
-                    <a class="more" href="https://meducation.health/" target="_blank" rel="noopener">Visit Meducation <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-                </div>
+        <a class="medu lift reveal" href="https://meducation.health/" target="_blank" rel="noopener">
+            <div class="medu__copy">
+                <p class="medu__from">Also by SciBorg</p>
+                <h2 class="medu__word" id="meducation-title"><span>meducation<span class="medu__dot">.</span></span><span class="medu__beta">Beta</span></h2>
+                <p class="medu__tagline">Every patient deserves a handout written for them<span class="medu__dot">.</span></p>
+                <p class="medu__text">Patient-education software for South African GP practices. Choose the condition and the medicines you've prescribed, and Meducation writes a clinically reviewed handout for that patient, in your practice's branding. No patient details are stored.</p>
+                <span class="medu__link">meducation.health <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </div>
-            <figure class="product__shot">
+            <figure class="medu__shot">
                 <picture>
                     <source srcset="assets/products/meducation/brochure-preview.webp" type="image/webp">
-                    <img src="assets/products/meducation/brochure-preview.png" width="800" height="761" loading="lazy" alt="Part of a sample Meducation brochure on kidney stones, from a fictional practice, Kestrel Lane Family Practice">
+                    <img src="assets/products/meducation/brochure-preview.png" width="800" height="761" loading="lazy" alt="Part of a sample Meducation handout on kidney stones, from a fictional practice, Kestrel Lane Family Practice">
                 </picture>
             </figure>
-        </div>
+        </a>
     </div>
 </section>
 

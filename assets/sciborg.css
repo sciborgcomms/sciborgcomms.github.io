@@ -808,25 +808,34 @@ a.card:hover { color: var(--text); }
 }
 @media (max-width: 420px) { .rotator, .rotator-static { font-size: 19px; } }
 
-/* ---------- Homepage: Meducation, our product ---------- */
-.product {
-  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 48px; align-items: center;
-  background: var(--card); border-radius: 26px; padding: 48px; box-shadow: var(--shadow);
+/* ---------- Homepage: Meducation, shown in its own brand ----------
+   Colours and type come from the Meducation brand (Dec 2026 handover): forest #0E2420, mint #38DAA8,
+   muted-on-dark #9FB3AC, Instrument Sans, and the mint full stop. */
+.medu {
+  --medu-forest: #0E2420; --medu-mint: #38DAA8; --medu-muted: #9FB3AC;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center;
+  background: var(--medu-forest); color: #FFFFFF; border-radius: 28px; padding: 56px 56px 0 56px; overflow: hidden;
+  font-family: 'Instrument Sans', system-ui, sans-serif; text-decoration: none; box-shadow: var(--shadow);
 }
-.product__kicker { margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--hl-small); }
-.product__points { list-style: none; margin: 20px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
-.product__points li { font-size: 14px; font-weight: 500; padding: 7px 14px; border-radius: 999px; background: var(--tag-a-bg); color: var(--tag-a-text); }
-.product__note { margin: 18px 0 0; font-size: 14px; color: var(--muted); }
-.product .btn-row { align-items: center; gap: 14px 24px; }
-.product .more { margin-top: 0; text-decoration: none; }
-.product__shot { margin: 0; }
-.product__shot img {
-  display: block; width: 100%; height: auto; border-radius: 14px;
-  -webkit-mask-image: linear-gradient(#000 72%, transparent); mask-image: linear-gradient(#000 72%, transparent);
+.medu:hover { color: #FFFFFF; }
+.medu__copy { padding-bottom: 56px; }
+.medu__from { margin: 0 0 18px; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--medu-mint); }
+.medu__word { margin: 0; display: flex; align-items: center; gap: 14px; font-size: clamp(48px, 6vw, 80px); font-weight: 600; line-height: 1; letter-spacing: -0.055em; color: #FFFFFF; }
+.medu__dot { color: var(--medu-mint); }
+.medu__beta { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--medu-mint); border: 1px solid rgba(56, 218, 168, .45); border-radius: 6px; padding: 3px 7px; }
+.medu__tagline { margin: 18px 0 0; font-size: clamp(22px, 2.3vw, 28px); font-weight: 500; line-height: 1.2; letter-spacing: -0.025em; color: #FFFFFF; }
+.medu__text { margin: 16px 0 0; max-width: 480px; font-size: 16px; line-height: 1.6; color: var(--medu-muted); }
+.medu__link { display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; font-weight: 600; color: var(--medu-mint); }
+.medu:hover .arrow { transform: translateX(4px); }
+.medu__shot { margin: 0; align-self: end; }
+.medu__shot img {
+  display: block; width: 100%; height: auto; border-radius: 14px 14px 0 0;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, .35); transform: translateY(12px);
+  -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent);
 }
 @media (max-width: 900px) {
-  .product { grid-template-columns: 1fr; gap: 32px; padding: 32px 24px; }
+  .medu { grid-template-columns: 1fr; gap: 8px; padding: 40px 28px 0; }
+  .medu__copy { padding-bottom: 24px; }
 }
 .product-mention { max-width: 820px; margin: 0 auto; padding: 8px var(--sb-gutter) 72px; text-align: center; font-size: 15px; color: var(--muted); }
-.product .h2 { font-size: clamp(30px, 3.2vw, 42px); }
 .page-postgraduate .hero__title { font-size: clamp(44px, 5.4vw, 76px); }
