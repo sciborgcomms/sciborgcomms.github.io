@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The pages search engines should list. When you add a new page, add a <url> block for it.
+     Update <lastmod> (YYYY-MM-DD) when a page's content changes. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://sciborgcommunications.com/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://sciborgcommunications.com/industry.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://sciborgcommunications.com/postgraduate.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://sciborgcommunications.com/privacy.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://sciborgcommunications.com/terms.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+</urlset>
