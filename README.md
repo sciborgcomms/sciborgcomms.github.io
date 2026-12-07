@@ -74,7 +74,7 @@ The SAJS paper's DOI isn't active yet, and the South African Orthopaedic Journal
 
 ## Content still to add
 These sections are built but switched off with a `hidden` attribute until the content exists. Search the HTML for `PENDING`.
-- **Co-founder profile** (`index.html#about`, and a line on `industry.html#team`): name, photo (`assets/team/co-founder.jpg`), title, post-nominals, credentials, bio, LinkedIn.
+- **Team profile** (`index.html#about`): Wynand van Losenoord, switched on 7 Dec 2026. Photo in `assets/team/wynand-van-losenoord.jpg` and `.webp` (920 × 1150, 4:5), cropped from the originals Wynand supplied. Only Wynand appears publicly; don't add other team members without their consent.
 - **Industry testimonial** (`index.html#testimonials`): quote plus role and company type.
 - **Insights** (`index.html#insights`): links to real articles.
 
