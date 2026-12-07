@@ -2,6 +2,10 @@
 
 The SciBorg Communications website (sciborgcommunications.com), served by GitHub Pages from `main`.
 
+## Writing rule
+
+All copy (site, bios, social posts, emails, decks) should read as written by a person: short, concrete sentences with facts, no AI tell-tale phrasing ("brings X years of experience", "is committed to", "passionate about", "leverage", "seamless", "robust", "top-tier", "and beyond", clichés, em-dash chains, exclamation marks in headlines). Rewrite supplied text lightly to match, keeping the facts.
+
 ## Pages
 - `index.html`: homepage, industry first (see "Homepage" below)
 - `postgraduate.html`: **Postgraduate Research Support** (registrars, MMed, MSc, Masters, PhD): services, How We Work, testimonials, Refer & Earn. The menu calls it "Postgraduate" (Industry · Postgraduate · Published Work · About, the same order as the homepage); Refer & Earn is only in the footer and on this page. Keep the search terms (postgraduate, registrar, MMed, MSc, Masters, PhD, thesis, dissertation, research protocol, journal publication, South Africa) in its title, description and intro if you rewrite it.
