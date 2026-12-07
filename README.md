@@ -2,9 +2,9 @@
 
 The SciBorg Communications website (sciborgcommunications.com), served by GitHub Pages from `main`.
 
-## Writing rule
+## Style rule
 
-All copy (site, bios, social posts, emails, decks) should read as written by a person: short, concrete sentences with facts, no AI tell-tale phrasing ("brings X years of experience", "is committed to", "passionate about", "leverage", "seamless", "robust", "top-tier", "and beyond", clichés, em-dash chains, exclamation marks in headlines). Rewrite supplied text lightly to match, keeping the facts.
+Avoid styling that looks AI-generated: no middle-dot "·" separators in titles or role lines, no rows of pill-shaped badge callouts, no decorative lines under headings or coloured stripes on card edges. Text people supply (bios, quotes) stays exactly as they wrote it.
 
 ## Pages
 - `index.html`: homepage, industry first (see "Homepage" below)
