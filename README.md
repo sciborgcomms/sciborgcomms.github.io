@@ -18,6 +18,8 @@ Avoid styling that looks AI-generated: no middle-dot "·" separators in titles o
 ## Search engines
 - `sitemap.xml` lists the pages search engines should show. When you add a page, add a `<url>` block for it, and update `<lastmod>` when a page changes a lot.
 - `robots.txt` lets all search engines and AI assistants read the whole site and points them to the sitemap.
+- `llms.txt` is a short plain-text summary of the site for AI assistants. Keep its facts (services, team, contact) in step with the pages.
+- The structured data (`application/ld+json` blocks) must match the visible text: when services, contact details, papers or the team change, update it too.
 - Google Search Console is verified for the whole domain with a DNS TXT record (`google-site-verification=…`) in Squarespace. Don't delete that record.
 
 ## Email footer banners
